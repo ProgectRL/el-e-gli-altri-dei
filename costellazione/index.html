@@ -86,7 +86,7 @@ ul{list-style:none;margin:0;padding:0}.op li{border-bottom:1px solid var(--line)
 <script>{
 // Dove porta «Nell’opera». Quando la costellazione sarà dentro l’app basta lasciarlo vuoto.
 const OPERA='../index.html';
-const SEZ=['','Dove compaiono i nomi','Uno o più individui?','Corpo, carattere e poteri','Quando compaiono','Parole difficili da tradurre','Nube, ruote, carri e tenda','Conferme e contrasti in altre fonti','Tavolette cuneiformi','India: dèi, carri celesti e armi','Gli dèi di Omero','Sacrifici: olocausto ed ecatombe'];
+const SEZ=['','Dove compaiono i nomi','Uno o più individui?','Corpo, carattere e poteri','Quando compaiono','Parole difficili da tradurre','Nube, ruote, carri e tenda','Conferme e contrasti in altre fonti','Tavolette cuneiformi','India: dèi, carri celesti e armi','Gli dèi di Omero','Sacrifici: olocausto ed ecatombe','Presi dagli dèi'];
 const K=[ // nome, nome breve, spiegazione, colore sul cielo, tratteggio
 ['Uniti nel testo','Uniti','Il testo li mette insieme o dice che sono la stessa cosa.','#4fd1be',[]],
 ['Distinti nel testo','Distinti','Il testo li tiene separati, o li mette uno contro l’altro.','#ff7d5c',[]],
@@ -95,7 +95,7 @@ const K=[ // nome, nome breve, spiegazione, colore sul cielo, tratteggio
 ['Ipotesi discussa','Ipotesi','Un collegamento possibile, su cui gli studiosi non sono d’accordo o che è solo una lettura.','#f2b653',[2,5]]];
 const ORD=[0,1,4,3,2];
 const G={d:['Dèi e nomi','<circle cx="8" cy="8" r="6"/>'],e:['Esseri e persone','<circle cx="8" cy="8" r="5.5" fill="none" stroke-width="3"/>'],o:['Oggetti e segni','<rect x="2.5" y="2.5" width="11" height="11"/>'],t:['Temi e parole','<path d="M8 1l7 7-7 7-7-7z"/>'],x:['Testi','<path d="M8 1.5l7 12.5H1z"/>']};
-const INIZIO=['elyon','dt32','uno-o-molti','kavod','carri','diluvio'];
+const INIZIO=['elyon','dt32','uno-o-molti','kavod','carri','diluvio','ascesa'];
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const bare=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,' ');
 const sw=k=>`<svg class="sw" viewBox="0 0 26 4" aria-hidden="true"><path d="M0 2h26" stroke="var(--k${k})" stroke-width="${k===2?2:4}" stroke-dasharray="${K[k][4].join(' ')}"/></svg>`;
