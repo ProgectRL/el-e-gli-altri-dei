@@ -1,0 +1,25 @@
+# El e gli altri dèi
+
+El, Elohim, Elyon e YHWH nei testi antichi: Bibbia ebraica, Qumran, apocrifi, iscrizioni, tavolette cuneiformi, testi indiani e Omero.
+
+**Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6.**
+
+Le traduzioni letterali, le note e i confronti sono realizzati con l’intelligenza artificiale, non da uno studioso.
+
+## Com'è fatto
+
+Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
+
+## Fonti e licenze dei dati
+
+| Dati | Fonte | Licenza |
+|---|---|---|
+| Bibbia ebraica (`versetti.json`) | [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb), Westminster Leningrad Codex | CC BY 4.0, testo di pubblico dominio |
+| Traduzione Riveduta, 1924 | [open-bibles](https://github.com/seven1m/open-bibles) | pubblico dominio |
+| Rotoli (`qumran.json`, `copie.json`) | [ETCBC/dss](https://github.com/ETCBC/dss), trascrizioni di Martin Abegg | CC BY-NC 4.0 |
+| Settanta (in `apocrifi.json`) | [CenterBLC/LXX](https://github.com/CenterBLC/LXX), Rahlfs 1935 | CC BY-NC 4.0 |
+| Pseudepigrafi (in `apocrifi.json`) | [Online Critical Pseudepigrapha](https://pseudepigrapha.org/) | CC BY 4.0 |
+| Siracide ebraico (`siracide.json`) | [bensira-xml](https://github.com/metz-theolab/bensira-xml), Rey e Reymond 2024 | CC BY-SA 4.0 |
+| Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
+
+I dati sono stati scelti, riordinati, classificati e in parte tradotti per questo progetto. I dati BY-NC compaiono anche in altri file, quindi il sito nel suo insieme va usato **senza scopo di lucro**.

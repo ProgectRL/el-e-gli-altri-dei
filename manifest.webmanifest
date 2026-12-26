@@ -1,0 +1,49 @@
+{
+ "id": "./",
+ "name": "El e gli altri dèi",
+ "short_name": "El e gli altri",
+ "description": "El, Elohim, Elyon e YHWH nella Bibbia, a Qumran e negli apocrifi, accanto a tavolette cuneiformi, testi indiani e Omero.",
+ "lang": "it",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1b2a8c",
+ "theme_color": "#1b2a8c",
+ "categories": [
+  "books",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Costellazione dei concetti",
+   "url": "costellazione/index.html"
+  }
+ ]
+}
