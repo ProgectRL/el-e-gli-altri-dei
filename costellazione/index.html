@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
 <title>Costellazione dei concetti, El e gli altri dèi</title>
-<meta name="claude:search" content="Mappa a costellazione dei concetti dell’opera El e gli altri dèi: figure divine, esseri, oggetti, temi e testi antichi come stelle, uniti da linee che dicono se il legame è un’unione, una distinzione, un parallelo o un’ipotesi. Si tocca una stella per accendere i suoi legami e leggere i passi. Il cielo è in tre dimensioni e si gira con un dito. Fondo blu notte, pannello di lettura sotto. Grafo della conoscenza, mappa concettuale, second brain.">
+<meta name="claude:search" content="Mappa a costellazione dei concetti dell’opera El e gli altri dèi: figure divine, esseri, oggetti, temi e testi antichi come stelle, uniti da linee che dicono se il legame è una parentela, un’unione, una distinzione, un parallelo o un’ipotesi. Si tocca una stella per accendere i suoi legami e leggere i passi. Il cielo è in tre dimensioni e si gira con un dito. Fondo blu notte, pannello di lettura sotto. Grafo della conoscenza, mappa concettuale, second brain.">
 <meta name="author" content="Lodovico Rossetti"><meta name="theme-color" content="#0a0f36"><link rel="icon" href="../icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../icona-180.png"><link rel="manifest" href="../manifest.webmanifest">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -15,7 +15,7 @@
 @font-face { font-family: 'Frank Ruhl Libre'; font-style: normal; font-display: swap; font-weight: 300 900; src: url(../font/frank-ruhl-libre-extra-wght-normal.woff2) format('woff2'); unicode-range: U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312, U+326-328, U+335, U+338, U+3C0, U+2000-2001, U+2003-2008, U+200A, U+201F, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+2206, U+2211, U+221A, U+222B, U+2260, U+2264-2265, U+25CA, U+3000, U+FB01-FB02; }
 
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10131f);--ink:light-dark(#14172a,#eceefa);--mute:light-dark(#565b75,#a9aecb);--line:light-dark(#d9dcec,#2d3352);--blue:light-dark(#2438b8,#8b9bff);--red:light-dark(#d01f3c,#ff6b80);
---k0:light-dark(#0a6c62,#4fd1be);--k1:light-dark(#bf2f0c,#ff7d5c);--k2:light-dark(#565b75,#c9cee8);--k3:light-dark(#2438b8,#8fb0ff);--k4:light-dark(#8f5600,#f2b653)}
+--k0:light-dark(#0a6c62,#4fd1be);--k1:light-dark(#bf2f0c,#ff7d5c);--k2:light-dark(#565b75,#c9cee8);--k3:light-dark(#2438b8,#8fb0ff);--k4:light-dark(#8f5600,#f2b653);--k5:light-dark(#a3207a,#f79be0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -86,16 +86,17 @@ ul{list-style:none;margin:0;padding:0}.op li{border-bottom:1px solid var(--line)
 <script>{
 // Dove porta «Nell’opera». Quando la costellazione sarà dentro l’app basta lasciarlo vuoto.
 const OPERA='../index.html';
-const SEZ=['','Dove compaiono i nomi','Uno o più individui?','Corpo, carattere e poteri','Quando compaiono','Parole difficili da tradurre','Nube, ruote, carri e tenda','Conferme e contrasti in altre fonti','Tavolette cuneiformi','India: dèi, carri celesti e armi','Gli dèi di Omero','Sacrifici: olocausto ed ecatombe','Presi dagli dèi'];
+const SEZ=['','Dove compaiono i nomi','Uno o più individui?','Corpo, carattere e poteri','Quando compaiono','Parole difficili da tradurre','Nube, ruote, carri e tenda','Conferme e contrasti in altre fonti','Tavolette cuneiformi','India: dèi, carri celesti e armi','Gli dèi di Omero','Sacrifici: olocausto ed ecatombe','Presi dagli dèi','Parentele degli elohim'];
 const K=[ // nome, nome breve, spiegazione, colore sul cielo, tratteggio
 ['Uniti nel testo','Uniti','Il testo li mette insieme o dice che sono la stessa cosa.','#4fd1be',[]],
 ['Distinti nel testo','Distinti','Il testo li tiene separati, o li mette uno contro l’altro.','#ff7d5c',[]],
 ['Insieme nel racconto','Insieme','Compaiono o agiscono nello stesso passo. Non dice che siano la stessa cosa.','#c9cee8',[]],
 ['Parallelo','Paralleli','Un’idea o un’immagine simile. Non prova che un testo venga dall’altro.','#8fb0ff',[9,5]],
-['Ipotesi discussa','Ipotesi','Un collegamento possibile, su cui gli studiosi non sono d’accordo o che è solo una lettura.','#f2b653',[2,5]]];
-const ORD=[0,1,4,3,2];
+['Ipotesi discussa','Ipotesi','Un collegamento possibile, su cui gli studiosi non sono d’accordo o che è solo una lettura.','#f2b653',[2,5]],
+['Parentela','Parentele','Genitori, figli, fratelli o sposi. Ogni legame dice il grado e se è scritto nel testo, incerto o noto solo da altre fonti.','#f79be0',[]]];
+const ORD=[5,0,1,4,3,2];
 const G={d:['Dèi e nomi','<circle cx="8" cy="8" r="6"/>'],e:['Esseri e persone','<circle cx="8" cy="8" r="5.5" fill="none" stroke-width="3"/>'],o:['Oggetti e segni','<rect x="2.5" y="2.5" width="11" height="11"/>'],t:['Temi e parole','<path d="M8 1l7 7-7 7-7-7z"/>'],x:['Testi','<path d="M8 1.5l7 12.5H1z"/>']};
-const INIZIO=['elyon','dt32','uno-o-molti','kavod','carri','diluvio','ascesa'];
+const INIZIO=['elyon','dt32','uno-o-molti','crono','vigilanti','kavod','carri','diluvio','ascesa'];
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const bare=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,' ');
 const sw=k=>`<svg class="sw" viewBox="0 0 26 4" aria-hidden="true"><path d="M0 2h26" stroke="var(--k${k})" stroke-width="${k===2?2:4}" stroke-dasharray="${K[k][4].join(' ')}"/></svg>`;
@@ -186,7 +187,7 @@ function panel(){
 <h3>Che cosa dicono le linee</h3><ul class="leg">${ORD.map(k=>`<li>${sw(k)}<div><b>${K[k][0]}.</b> ${K[k][2]}</div></li>`).join('')}</ul>
 <h3>Che cosa dicono le forme</h3><ul class="leg">${Object.keys(G).map(g=>`<li>${shape(g)}<div>${G[g][0]}</div></li>`).join('')}</ul><p>Una stella più grande ha più legami. Quelle più chiare sono più vicine a chi guarda. La posizione nello spazio avvicina i concetti legati tra loro e serve solo a leggere meglio la mappa: non è una misura.</p>
 <details><summary>Tutti i concetti, in elenco</summary>${Object.keys(G).map(g=>`<h3>${G[g][0]}</h3><div class="idx">${N.map((n,i)=>[n,i]).filter(x=>x[0][2]===g).map(x=>`<button data-n="${x[1]}">${esc(x[0][1])}</button>`).join('')}</div>`).join('')}</details>
-<details><summary>Metodo e limiti</summary><p>È una scelta, non un elenco completo: raccoglie i concetti principali dell’opera e i legami che l’opera descrive. Il tipo di ogni legame è una valutazione fatta per questa mappa.</p><p>I passi sono nella traduzione che si legge nell’opera, fatta con l’intelligenza artificiale. Le parentesi quadre contengono note e parole assenti nell’originale.</p></details>
+<details><summary>Metodo e limiti</summary><p>È una scelta, non un elenco completo: raccoglie i concetti principali dell’opera e i legami che l’opera descrive. Il tipo di ogni legame è una valutazione fatta per questa mappa.</p><p>I passi sono nella traduzione che si legge nell’opera, fatta con l’intelligenza artificiale. Le parentesi quadre contengono note e parole assenti nell’originale.</p><p>Per le parentele di Ugarit, Babilonia ed Egitto la fonte è soprattutto Wikipedia, non i testi originali.</p></details>
 <p class="fi">Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6</p>`}
  $('body').innerHTML=h;$('body').scrollTop=0;
 }
