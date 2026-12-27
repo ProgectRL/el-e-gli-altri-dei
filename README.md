@@ -8,7 +8,7 @@ Le traduzioni letterali, le note e i confronti sono realizzati con l’intellige
 
 ## Com'è fatto
 
-Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
+Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. `versione.json` dice il numero e la data dell'ultima versione pubblicata: l'app lo confronta con il proprio. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
 
 ## Fonti e licenze dei dati
 
