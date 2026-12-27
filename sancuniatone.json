@@ -1,0 +1,1014 @@
+{
+"g": [
+"I fatti e i miti che li coprono",
+"L’inizio del mondo e i primi uomini",
+"Elioun, El e la loro famiglia",
+"Il regno di El",
+"Figli offerti, circoncisione, pietre e ali"
+],
+"t": [
+"Filone di Biblo",
+"Sancuniatone, nel greco di Filone",
+"Porfirio",
+"Eusebio",
+"Filone o Porfirio"
+],
+"n": [
+[
+"Elioun, detto Hypsistos",
+"Elyon [che sta in alto]",
+"Sicuro: il testo stesso lo traduce"
+],
+[
+"Elos, cioè Kronos",
+"El",
+"Sicuro"
+],
+[
+"Eloeim",
+"elohim",
+"La forma è la stessa. Qui è un gruppo"
+],
+[
+"Beelsamen",
+"baal shamayim [signore dei cieli]",
+"Sicuro: il testo stesso lo traduce"
+],
+[
+"Dagon, cioè Siton",
+"Dagon; dagan [grano]",
+"Sicuro"
+],
+[
+"Astarte",
+"Ashtoret",
+"Sicuro"
+],
+[
+"Baaltis",
+"baalat [signora]",
+"Molto probabile"
+],
+[
+"Mouth, cioè Thanatos",
+"mavet [morte]; Mot a Ugarit",
+"Sicuro: il testo stesso lo traduce"
+],
+[
+"Demarous",
+"Dmrn, titolo di Baal a Ugarit",
+"Molto probabile"
+],
+[
+"Adodos",
+"Hadad",
+"Molto probabile"
+],
+[
+"Sydyk, il giusto",
+"tzedek [giustizia]",
+"Molto probabile"
+],
+[
+"Misor",
+"mishor [piano, equità]",
+"Probabile"
+],
+[
+"Zophasemin",
+"tzofe shamayim [chi osserva i cieli]",
+"Molto probabile: il testo lo traduce così"
+],
+[
+"Baitylos, baitylia",
+"bet-El [casa di El]",
+"Discusso"
+],
+[
+"Ieoud, figlio unico",
+"yachid [unico]",
+"Discusso"
+],
+[
+"Baau, la notte",
+"bohu [deserto, vuoto]",
+"Discusso"
+],
+[
+"Ieuo (in Porfirio)",
+"YHWH",
+"Molto probabile"
+]
+],
+"f": [
+[
+"«Respinsero i fatti e idearono allegorie e miti»",
+0,
+0,
+"Proemio di Filone, Prep. ev. 1,9,26",
+"Filone dice che in principio c’erano dei fatti. I più recenti fra chi parla di cose sacre li respinsero, misero al loro posto allegorie e miti, e li circondarono di riti segreti, perché nessuno vedesse più che cosa era accaduto.",
+[
+[
+"Eusebio, Prep. ev. 1,9,26 (inizio)",
+"Ma i più recenti degli hierologoi [chi parla di cose sacre] respinsero i fatti avvenuti dal principio e, ideate allegorie e mythoi [racconti], e plasmata [per essi] una parentela con ciò che accade nel cosmo, stabilirono mysteria [riti segreti] [e] portarono su di essi molto typhos [fumo, boria], così che non facilmente uno vedesse le cose avvenute secondo verità.",
+"Ἀλλ’ οἱ μὲν νεώτατοι τῶν ἱερολόγων τὰ μὲν γεγονότα πράγματα ἐξ ἀρχῆς ἀπεπέμψαντο, ἀλληγορίας δὲ καὶ μύθους ἐπινοήσαντες καὶ τοῖς κοσμικοῖς παθήμασι συγγένειαν πλασάμενοι μυστήρια κατέστησαν, πολὺν αὐτοῖς ἐπῆγον τῦφον, ὡς μὴ ῥᾳδίως τινὰ συνορᾶν τὰ κατ’ ἀλήθειαν γενόμενα",
+"Letterale dal greco"
+]
+],
+"È il contrario di come di solito si leggono i miti: per Filone il mito non è la forma antica del racconto, ma una copertura messa dopo.",
+"È un’affermazione di Filone, non un fatto accertato. Filone non mostra il testo «senza miti»: chiede al lettore di credergli.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Gli scritti nascosti nei templi, ritrovati e nascosti di nuovo",
+0,
+0,
+"Proemio di Filone, Prep. ev. 1,9,24 e 1,9,26",
+"Sancuniatone cerca gli scritti di Taautos, l’inventore delle lettere, e trova nei templi testi che non tutti conoscevano. Toglie di mezzo mito e allegorie. Poi i sacerdoti venuti dopo nascondono tutto di nuovo.",
+[
+[
+"Eusebio, Prep. ev. 1,9,24",
+"Sanchouniathon, uomo che molto aveva appreso e di molto si era occupato, e che desiderava sapere da tutti le cose dal principio, da quando il tutto si compose, con molta cura cercò a fondo le cose di Taautos, sapendo che di quelli nati sotto il sole il primo è Taautos, colui che ideò il ritrovamento delle lettere e diede inizio alla scrittura delle memorie.",
+"ὁ Σαγχουνιάθων, ἀνὴρ πολυμαθὴς καὶ πολυπράγμων γενόμενος, καὶ τὰ ἐξ ἀρχῆς, ἀφ’ οὗ τὰ πάντα συνέστη, παρὰ πάντων εἰδέναι ποθῶν, πολυφροντίστως ἐξεμάστευσε τὰ Τααύτου, εἰδὼς ὅτι τῶν ὑφ’ ἡλίῳ γεγονότων πρῶτός ἐστι Τάαυτος, ὁ τῶν γραμμάτων τὴν εὕρεσιν ἐπινοήσας καὶ τῆς τῶν ὑπομνημάτων γραφῆς κατάρξας",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 1,9,26 (seguito)",
+"Ma lui, imbattutosi negli [scritti] nascosti [apokrypha] trovati [e venuti] dagli adyta [luoghi dove non si entra], composti in lettere degli Ammouneis, che non erano noti a tutti, esercitò da sé lo studio di ogni cosa; e, posto il termine all’opera, tolti di mezzo il mythos [racconto] degli inizi e le allegorie, compì il proposito; finché di nuovo gli hiereis [addetti al sacro] venuti dopo, in tempi successivi, vollero nasconderla e riportarla a ciò che somiglia a un mito.",
+"ὁ δὲ συμβαλὼν τοῖς ἀπὸ τῶν ἀδύτων εὑρεθεῖσιν ἀποκρύφοις Ἀμμουνέων γράμμασι συγκειμένοις, ἃ δὴ οὐκ ἦν πᾶσι γνώριμα, τὴν μάθησιν ἁπάντων αὐτὸς ἤσκησε· καὶ τέλος ἐπιθεὶς τῇ πραγματείᾳ, τὸν κατ’ ἀρχὰς μῦθον καὶ τὰς ἀλληγορίας ἐκποδὼν ποιησάμενος, ἐξηνύσατο τὴν πρόθεσιν, ἕως πάλιν οἱ ἐπιγενόμενοι ἱερεῖς χρόνοις ὕστερον ἠθέλησαν αὐτὴν ἀποκρύψαι, καὶ εἰς τὸ μυθῶδες ἀποκαταστῆσαι",
+"Letterale dal greco"
+]
+],
+"Anche in 2 Re 22 un libro viene ritrovato in un tempio e cambia ciò che si credeva. Lì però il libro è letto al re e al popolo, qui è nascosto di nuovo.",
+"«Nasconderla» in greco è al femminile: può essere l’opera, o la conoscenza ritrovata. La parola «verità» non è l’oggetto scritto. Chi siano gli Ammouneis non è sicuro: forse i sacerdoti di Ammon. Il libro segreto trovato in un tempio è anche un modo comune, nell’antichità, per dare autorità a un’opera.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"«La verità sembra una sciocchezza»: l’accusa ai Greci",
+0,
+0,
+"Prep. ev. 1,10,40-41",
+"I Greci avrebbero preso i racconti fenici, li avrebbero ornati e resi tragici, e con quelli avrebbero vinto la verità. Chi è cresciuto con i miti, dice Filone, non sa più toglierseli.",
+[
+[
+"Eusebio, Prep. ev. 1,10,40",
+"Gli Elleni, che per ingegno superano tutti, dapprima si appropriarono della maggior parte [di queste cose], poi con ornamenti aggiunti le resero in vari modi tragedia e, ideando di incantare con i piaceri dei mythoi [racconti], le variarono in ogni modo. Da qui Esiodo e i [poeti] ciclici, celebrati tutt’intorno, plasmarono theogoniai [nascite di dèi], gigantomachiai [battaglie di giganti] e titanomachiai [battaglie di Titani] loro proprie, e mutilazioni; e portandole in giro vinsero la verità.",
+"Οἱ δὲ Ἕλληνες εὐφυΐᾳ πάντας ὑπερβαλλόμενοι τὰ μὲν πρῶτα πλεῖστα ἐξιδιώσαντο, εἶτα καὶ τοῖς προκοσμήμασι ποικίλως ἐξετραγῴδησαν, ταῖς τε τῶν μύθων ἡδοναῖς θέλγειν ἐπινοοῦντες παντοίως ἐποίκιλλον. ἔνθεν Ἡσίοδος οἵ τε κυκλικοὶ περιηχημένοι θεογονίας καὶ γιγαντομαχίας καὶ Τιτανομαχίας ἔπλασαν ἰδίας καὶ ἐκτομὰς, οἷς συμπεριφερόμενοι ἐξενίκησαν τὴν ἀλήθειαν",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 1,10,41",
+"Le nostre orecchie, cresciute insieme alle finzioni di quelli e occupate in anticipo da molti secoli, custodiscono come un deposito la mythopoiia [fabbricazione di miti] che hanno ricevuto, come dissi anche cominciando; e questa, aiutata dal tempo, ha reso la sua presa difficile da togliere, così che la verità sembra una sciocchezza, e il falso [nothon: bastardo] del racconto [sembra] verità.",
+"σύντροφοι δὲ τοῖς ἐκείνων πλάσμασιν αἱ ἀκοαὶ ἡμῶν γενόμεναι, καὶ προληφθεῖσαι πολλοῖς αἰῶσιν, ὡς παρακαταθήκην φυλάσσουσιν ἣν παρεδέξαντο μυθοποιίαν, καθάπερ καὶ ἀρχόμενος εἶπον, ἥτις συνεργηθεῖσα χρόνῳ δυσεξίτητον αὐτῆς τὴν κατοχὴν εἴργασται, ὥστε τὴν μὲν ἀλήθειαν δοκεῖν λῆρον, τὸ δὲ τῆς ἀφηγήσεως νόθον ἀλήθειαν",
+"Letterale dal greco"
+]
+],
+"È il passo più forte sulla verità nascosta. Sul prestito dei Greci dall’Oriente gli studi moderni in parte gli danno ragione: la lotta fra padre e figlio per il regno del cielo c’è già in tavolette ittite, prima di Esiodo (sezione 8).",
+"Filone è un autore di Biblo che scrive in greco sotto Roma, e ha interesse a mostrare che la sua terra viene prima della Grecia.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"«Sviati dall’ambiguità della traduzione»",
+0,
+0,
+"Prep. ev. 1,10,8",
+"Filone spiega perché insiste sui nomi: i Greci non li conoscevano, li intesero in altro modo e furono sviati dalla traduzione.",
+[
+[
+"Eusebio, Prep. ev. 1,10,8",
+"Non a caso infatti abbiamo distinto queste cose in molti modi, ma riguardo ai successivi fraintendimenti dei nomi che sono nei fatti: gli Elleni, non conoscendoli, li intesero in altro modo, sviati dall’ambiguità della traduzione.",
+"Οὐ γὰρ ματαίως αὐτὰ πολλαχῶς διεστειλάμεθα, ἀλλὰ πρὸς τὰς αὖθις παρεκδοχὰς τῶν ἐν τοῖς πράγμασιν ὀνομάτων, ἅπερ οἱ Ἕλληνες ἀγνοήσαντες ἄλλως ἐξεδέξαντο, πλανηθέντες τῇ ἀμφιβολίᾳ τῆς μεταφράσεως",
+"Letterale dal greco"
+]
+],
+"È lo stesso problema di Elohim ed El nelle Bibbie moderne: quando un nome diventa «Dio», non si vede più chi c’era sotto. Per questo qui i nomi restano come sono.",
+"Anche Filone traduce, e spesso sostituisce: scrive Kronos per El, Zeus per Baal, Hermes per Taautos. Le sue equivalenze sono interpretazioni.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Dèi mortali e dèi immortali",
+0,
+0,
+"Proemio di Filone, Prep. ev. 1,9,29",
+"La regola di lettura di tutta l’opera: gli dèi più grandi erano persone che avevano trovato cose utili, onorate dopo la morte con templi, stele e feste. Solo sole, luna, astri ed elementi erano dèi per natura.",
+[
+[
+"Eusebio, Prep. ev. 1,9,29",
+"I più antichi dei barbari, soprattutto Fenici ed Egizi, dai quali anche gli altri esseri umani presero, ritenevano theoi [dèi] grandissimi coloro che avevano trovato le cose per il bisogno della vita, o che in qualche cosa avevano fatto bene ai popoli. […] [Dèi] di natura conoscevano soltanto il sole e la luna e gli altri astri erranti e gli elementi e ciò che è congiunto a questi, così che per loro alcuni theoi erano mortali, altri immortali.",
+"οἱ παλαίτατοι τῶν βαρβάρων, ἐξαιρέτως δὲ Φοίνικές τε καὶ Αἰγύπτιοι, παρ’ ὧν καὶ οἱ λοιποὶ παρέλαβον ἄνθρωποι, θεοὺς ἐνόμιζον μεγίστους τοὺς τὰ πρὸς τὴν βιωτικὴν χρείαν εὑρόντας, ἢ καὶ κατά τι εὖ ποιήσαντας τὰ ἔθνη … φυσικοὺς δὲ ἥλιον καὶ σελήνην καὶ τοὺς λοιποὺς πλανήτας ἀστέρας καὶ τὰ στοιχεῖα καὶ τὰ τούτοις συναφῆ θεοὺς μόνους ἐγίνωσκον, ὥστ’ αὐτοῖς τοὺς μὲν θνητοὺς, τοὺς δὲ ἀθανάτους θεοὺς εἶναι",
+"Letterale dal greco"
+],
+[
+"Salmi 82,6",
+"Io ho detto: elohim [siete] voi, e figli di Elyon [che sta in alto] tutti voi.",
+"אֲנִי אָמַרְתִּי אֱלֹהִים אַתֶּם וּבְנֵי עֶלְיוֹן כֻּלְּכֶם",
+"Letterale dall’ebraico"
+],
+[
+"Salmi 82,7",
+"Certo come adam [essere umano] morirete, e come uno dei principi cadrete.",
+"אָכֵן כְּאָדָם תְּמוּתוּן וּכְאַחַד הַשָּׂרִים תִּפֹּלוּ",
+"Letterale dall’ebraico"
+]
+],
+"Nel Salmo 82 gli elohim moriranno «come adam». L’idea di elohim che muoiono è in tutti e due, ma nel Salmo è una condanna, non l’origine degli dèi.",
+"Leggere gli dèi come antichi re è un metodo greco, chiamato evemerismo da Evemero (circa 300 a.C.). È uno dei motivi per cui molti studiosi pensano che la forma attuale dell’opera sia di età ellenistica o romana.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Evemerismo",
+"https://en.wikipedia.org/wiki/Euhemerism"
+]
+]
+],
+[
+"Thabion, il primo a trasformare tutto in allegoria",
+0,
+1,
+"Prep. ev. 1,10,39",
+"Il testo fa anche un nome. Il primo hierophantes dei Fenici, Thabion, mescolò i fatti con ciò che accade nella natura e li consegnò a chi guidava i riti. Quelli accrebbero ancora il fumo.",
+[
+[
+"Eusebio, Prep. ev. 1,10,39",
+"Tutte queste cose Thabion, che fu primissimo hierophantes [chi mostra le cose sacre] dei Fenici nati da sempre, dopo averle rese allegoria e mescolate a ciò che accade nella natura e nel cosmo, le consegnò a chi celebra e ai prophetai [chi parla per un altro] che danno inizio ai riti; e quelli, ideando in ogni modo di accrescere il typhos [fumo, boria], le consegnarono ai loro successori e a chi veniva introdotto.",
+"ταῦτα πάντα ὁ Θαβίων, ὃς πάμπρωτος τῶν ἀπ’ αἰῶνος γεγονότων Φοινίκων ἱεροφάντης, ἀλληγορήσας τοῖς τε φυσικοῖς καὶ κοσμικοῖς πάθεσιν ἀναμίξας, παρέδωκε τοῖς ὀργεῶσι καὶ τελετῶν κατάρχουσι προφήταις· οἱ δὲ τὸν τῦφον αὔξειν ἐκ παντὸς ἐπινοοῦντες τοῖς αὐτῶν διαδόχοις παρέδοσαν καὶ τοῖς ἐπεισάκτοις",
+"Letterale dal greco"
+]
+],
+"Il meccanismo descritto è una catena di trasmissione: fatti, allegoria, rito, successori.",
+"Il greco qui è guasto. Un’altra edizione legge il nome al genitivo, «di Thabion»: chi agisce sarebbe allora un suo figlio, o discendente. Di Thabion non si sa altro.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Un altro passo dice il contrario: è Taautos a nascondere",
+0,
+4,
+"Prep. ev. 1,10,43",
+"Qui non sono i sacerdoti tardi a coprire la dottrina: era già nascosta e ombreggiata di allegorie in Taautos. Due figure divine, Sourmoubelos e Thouro, la portano alla luce molte generazioni dopo.",
+[
+[
+"Eusebio, Prep. ev. 1,10,43",
+"A lui, dopo molte generazioni, theos [dio] Sourmoubelos e Thouro, quella rinominata Eusarthis, tenendo dietro, illuminarono la theologia [discorso sugli dèi] di Taautos, nascosta e ombreggiata da allegorie.",
+"ᾧ μετὰ γενεὰς πλείους θεὸς Σουρμουβηλὸς Θουρώ τε ἡ μετονομασθεῖσα Εὔσαρθις ἀκολουθήσαντες κεκρυμμένην τοῦ Τααύτου καὶ ἀλληγορίαις ἐπεσκιασμένην τὴν θεολογίαν ἐφώτισαν",
+"Letterale dal greco"
+]
+],
+"È il passo da mettere accanto al proemio: anche qui si parla di qualcosa di nascosto, ma chi nasconde e chi svela sono altri.",
+"I due racconti non vanno d’accordo. Inoltre Eusebio scrive solo «lo stesso, nello scritto sui Giudei»: può essere Filone o Porfirio. Il passo che segue, sul figlio unico, altrove è attribuito a Filone, e questo fa pensare a lui.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"«Da congetture e da indizi»",
+0,
+1,
+"Prep. ev. 1,10,5",
+"Subito dopo l’origine del mondo il testo dice da dove viene quel racconto: dagli scritti di Taautos, che lo ricavò da congetture e indizi.",
+[
+[
+"Eusebio, Prep. ev. 1,10,5",
+"Queste cose furono trovate scritte nella kosmogonia [nascita del cosmo] di Taautos e nelle sue memorie, da congetture e da indizi che la sua mente vide e trovò, e [che] illuminò per noi.",
+"Ταῦθ’ ηὑρέθη ἐν τῇ κοσμογονίᾳ γεγραμμένα Τααύτου καὶ τοῖς ἐκείνου ὑπομνήμασιν, ἔκ τε στοχασμῶν καὶ τεκμηρίων ὧν ἑώρακεν αὐτοῦ ἡ διάνοια καὶ ηὗρε καὶ ἡμῖν ἐφώτισεν",
+"Letterale dal greco"
+]
+],
+"Per l’inizio del mondo l’opera non dice di avere un testimone né una rivelazione. Dice di avere un ragionamento.",
+"È un limite che il testo stesso dichiara, e vale solo per la cosmogonia.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"«Le memorie di Hierombalos, sacerdote del dio Ieuo»",
+0,
+2,
+"Porfirio, Contro i cristiani IV, in Prep. ev. 1,9,21",
+"Porfirio, filosofo avversario dei cristiani, dice che Sancuniatone è attendibile sui Giudei perché ebbe le memorie di un sacerdote del dio Ieuo. Lo colloca prima della guerra di Troia.",
+[
+[
+"Eusebio, Prep. ev. 1,9,21",
+"Racconta le cose sui Giudei nel modo più vero, perché sono le più concordi con i loro luoghi e con i loro nomi, Sanchouniathon il Berytios [di Beirut], avendo preso le memorie da Hierombalos, lo hiereus [addetto al sacro] di theos [dio] Ieuo.",
+"ἱστορεῖ δὲ τὰ περὶ Ἰουδαίων ἀληθέστατα, ὅτι καὶ τοῖς τόποις καὶ τοῖς ὀνόμασιν αὐτῶν τὰ συμφωνότατα, Σαγχουνιάθων ὁ Βηρύτιος, εἰληφὼς τὰ ὑπομνήματα παρὰ Ἱερομβάλου τοῦ ἱερέως θεοῦ τοῦ Ἰευώ",
+"Letterale dal greco"
+]
+],
+"Ieuo è di solito inteso come una forma greca di YHWH. Hierombalos somiglia a Yerubbaal, l’altro nome di Gedeone (Giudici 6,32).",
+"Nei passi conservati Sancuniatone non parla dei Giudei. Le date di Porfirio non reggono: mette insieme la guerra di Troia, Mosè e la regina Semiramide.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Hierombalos, le proposte",
+"https://en.wikipedia.org/wiki/Hierombalus"
+]
+]
+],
+[
+"Perché Eusebio lo copia",
+0,
+3,
+"Prep. ev. 1,9,22",
+"Tutto quello che resta della cosmogonia e della storia degli dèi passa da Eusebio, vescovo cristiano del IV secolo. Lo cita per dimostrare che gli dèi dei popoli erano uomini e donne mortali, e non dei migliori.",
+[
+[
+"Eusebio, Prep. ev. 1,9,22",
+"Ma lui, andando avanti, chiama dèi non il theos [dio] che è sopra tutti, e nemmeno theoi [dèi] quelli nel cielo, ma uomini e donne mortali […] e attesta che questi sono proprio quelli che ancora adesso presso tutti sono ritenuti theoi.",
+"ὁ δὲ προιὼν, οὐ τὸν ἐπὶ πάντων θεὸν, οὐδὲ μὴν θεοὺς τοὺς κατ’ οὐρανὸν, θνητοὺς δὲ ἄνδρας καὶ γυναῖκας … θεολογεῖ. καὶ μαρτυρεῖ γε τούτους αὐτοὺς ἐκείνους εἶναι, τοὺς εἰσέτι καὶ νῦν θεοὺς παρὰ τοῖς πᾶσι νενομισμένους",
+"Letterale dal greco"
+]
+],
+"Eusebio e Filone hanno lo stesso interesse: dire che dietro gli dèi c’erano uomini. Filone lo fa per la storia fenicia, Eusebio per il cristianesimo.",
+"Eusebio sceglie i passi che gli servono e ne salta altri, e lo segnala: «e dopo altre cose», «e poco dopo».",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Vento scuro, chaos e desiderio",
+1,
+1,
+"Prep. ev. 1,10,1",
+"All’inizio ci sono aria scura e vento, e un chaos torbido, senza limite. Il vento si innamora dei propri principi: da quell’intreccio, chiamato desiderio, comincia tutto. Nessun dio crea.",
+[
+[
+"Eusebio, Prep. ev. 1,10,1",
+"Come principio del tutto pone un’aria tenebrosa e ventosa, o un soffio di aria tenebrosa, e chaos [apertura, vuoto] torbido, buio come erebos. Queste cose erano senza limite e per lungo aion [tempo] non avevano confine. Quando, dice, il pneuma [vento, soffio] si innamorò dei propri principi e avvenne una mescolanza, quell’intreccio fu chiamato pothos [desiderio]. Questo [è] il principio della fondazione di tutte le cose. Ma esso non conosceva la propria fondazione; e dal suo intreccio, del pneuma, nacque Mot.",
+"Τὴν τῶν ὅλων ἀρχὴν ὑποτίθεται ἀέρα ζοφώδη καὶ πνευματώδη, ἢ πνοὴν ἀέρος ζοφώδους, καὶ χάος θολερὸν, ἐρεβῶδες. ταῦτα δὲ εἶναι ἄπειρα καὶ διὰ πολὺν αἰῶνα μὴ ἔχειν πέρας. ὅτε δὲ, φησὶν, ἠράσθη τὸ πνεῦμα τῶν ἰδίων ἀρχῶν καὶ ἐγένετο σύγκρασις, ἡ πλοκὴ ἐκείνη ἐκλήθη πόθος. αὕτη δὲ ἀρχὴ κτίσεως ἁπάντων. αὐτὸ δὲ οὐκ ἐγίνωσκε τὴν αὐτοῦ κτίσιν, καὶ ἐκ τῆς αὐτοῦ συμπλοκῆς τοῦ πνεύματος ἐγένετο Μώτ",
+"Letterale dal greco"
+],
+[
+"Genesi 1,2",
+"E la terra era tohu e bohu [vuoto e deserto], e tenebra sul volto di tehom [acque profonde], e la ruach [vento, soffio] di Elohim aleggiava sul volto delle acque.",
+"וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל פְּנֵי הַמָּיִם",
+"Letterale dall’ebraico"
+]
+],
+"Buio, massa senza forma e vento stanno all’inizio anche in Genesi 1,2. Pneuma e ruach vogliono dire tutti e due vento e soffio.",
+"In Genesi la ruach è «di Elohim» e poi Elohim parla. Qui il vento agisce da solo e non sa di fondare il mondo. Un’origine senza dèi personali ricorda anche i filosofi greci.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Mot, l’uovo e gli osservatori del cielo",
+1,
+1,
+"Prep. ev. 1,10,2",
+"Mot è fango, o una mescolanza d’acqua che marcisce. Ne vengono i semi di ogni cosa, e viventi con una mente chiamati Zophasemin, «osservatori del cielo». Poi Mot brilla, con sole, luna e stelle.",
+[
+[
+"Eusebio, Prep. ev. 1,10,2",
+"Questo alcuni dicono che è fango, altri putrefazione di una mescolanza acquosa. E da questa nacque ogni seme di fondazione e la nascita del tutto. C’erano alcuni viventi che non avevano sensazione, dai quali nacquero viventi dotati di mente, e furono chiamati Zophasemin, cioè osservatori del cielo. E fu plasmato in modo simile a forma di uovo, e brillò Mot, e sole e luna e astri e grandi stelle.",
+"τοῦτό τινές φασιν ἰλὺν, οἱ δὲ ὑδατώδους μίξεως σῆψιν. καὶ ἐκ ταύτης ἐγένετο πᾶσα σπορὰ κτίσεως καὶ γένεσις τῶν ὅλων. ἦν δέ τινα ζῷα οὐκ ἔχοντα αἴσθησιν, ἐξ ὧν ἐγένετο ζῷα νοερὰ, καὶ ἐκλήθη Ζωφασημὶν, τοῦτ’ ἔστιν οὐρανοῦ κατόπται. καὶ ἀνεπλάσθη ὁμοίως ᾠοῦ σχήματι, καὶ ἐξέλαμψε Μὼτ, ἥλιός τε καὶ σελήνη ἀστέρες τε καὶ ἄστρα μεγάλα",
+"Letterale dal greco"
+]
+],
+"Zophasemin si spiega bene con parole semitiche: in ebraico tzofe [chi osserva] e shamayim [cieli]. È uno dei nomi che fanno pensare a una fonte fenicia vera. Per il senso ricorda gli ’irin [quelli che vegliano] di Daniele e di 1 Enoch.",
+"La somiglianza con gli ’irin è solo di idea: le parole sono diverse. Questo Mot (Μώτ), che è fango, non va confuso con Mouth (Μούθ), il figlio di El che è la morte.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Zophasemin",
+"https://ccel.org/ccel/schaff/encyc/encyc10/htm-old/0216=198.htm"
+]
+]
+],
+[
+"I primi uomini: Aion e Protogonos",
+1,
+1,
+"Prep. ev. 1,10,7",
+"Dal vento Kolpias e da Baau, che vuol dire notte, nascono i primi due mortali. Aion scopre il cibo degli alberi. I loro figli abitano la Fenicia e alzano le mani al sole, che chiamano signore del cielo.",
+[
+[
+"Eusebio, Prep. ev. 1,10,7",
+"Poi dice che dal vento Kolpias e da [sua] moglie Baau, e questo lo interpreta notte, nacquero Aion [tempo, vita] e Protogonos [nato per primo], uomini mortali, così chiamati; e che Aion trovò il nutrimento dagli alberi. Da questi i nati furono chiamati Genos [stirpe] e Genea [generazione], e abitarono la Fenicia; e, venute siccità, tendevano le mani al cielo verso il sole. Questo infatti, dice, ritenevano theos [dio], il solo signore del cielo, chiamandolo Beelsamen, che presso i Fenici è signore del cielo, Zeus presso gli Elleni.",
+"εἶτά φησι γεγενῆσθαι ἐκ τοῦ Κολπία ἀνέμου καὶ γυναικὸς Βάαυ, τοῦτο δὲ νύκτα ἑρμηνεύει, Αἰῶνα καὶ Πρωτόγονον, θνητοὺς ἄνδρας, οὕτω καλουμένους· εὑρεῖν δὲ τὸν Αἰῶνα τὴν ἀπὸ δένδρων τροφήν. ἐκ τούτων τοὺς γενομένους κληθῆναι Γένος καὶ Γενεὰν, καὶ οἰκῆσαι τὴν Φοινίκην· αὐχμῶν δὲ γενομένων τὰς χεῖρας εἰς οὐρανὸν ὀρέγειν πρὸς τὸν ἥλιον. τοῦτον γὰρ (φησὶ) θεὸν ἐνόμιζον μόνον οὐρανοῦ κύριον, Βεελσάμην καλοῦντες, ὅ ἐστι παρὰ Φοίνιξι κύριος οὐρανοῦ, Ζεὺς δὲ παρ’ Ἕλλησι",
+"Letterale dal greco"
+]
+],
+"Baau è stata accostata a bohu [deserto, vuoto] di Genesi 1,2, e il vento che genera ricorda il respiro di Genesi 2,7. Ci sono una prima coppia e un cibo degli alberi, come in Genesi 2 e 3.",
+"Qui nessuno modella gli uomini: nascono da un padre e da una madre. Non ci sono suolo, divieto o colpa. Il legame fra Baau e bohu è una proposta, non una certezza. L’edizione usata stampa Baaut, altre Baau.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Fuoco, pelli, barca e due stele",
+1,
+1,
+"Prep. ev. 1,10,10",
+"Le generazioni dopo inventano le cose della vita: il fuoco, le capanne, i vestiti di pelle, la navigazione. Ousoos va in mare su un albero e consacra due stele al fuoco e al vento, bagnandole con il sangue.",
+[
+[
+"Eusebio, Prep. ev. 1,10,10",
+"[Dice che Ousoos] preso un albero e tolti i rami, per primo osò entrare in mare; e consacrò due stelai [pietre erette] a fuoco e a pneuma [vento, soffio], e si prostrò, e versava ad esse sangue delle fiere che cacciava.",
+"δένδρου δὲ λαβόμενον τὸν Οὔσωον καὶ ἀποκλαδεύσαντα πρῶτον τολμῆσαι εἰς θάλατταν ἐμβῆναι· ἀνιερῶσαι δὲ δύο στήλας πυρὶ καὶ πνεύματι, καὶ προσκυνῆσαι, αἷμά τε σπένδειν αὐταῖς ἐξ ὧν ἤγρευε θηρίων",
+"Letterale dal greco"
+],
+[
+"Genesi 35,14",
+"Ed eresse Giacobbe una stele [matzevah: pietra eretta] nel luogo in cui aveva parlato con lui, una stele di pietra, e versò su di essa una libagione, e colò su di essa olio.",
+"וַיַּצֵּב יַעֲקֹב מַצֵּבָה בַּמָּקוֹם אֲשֶׁר דִּבֶּר אִתּוֹ מַצֶּבֶת אָבֶן וַיַּסֵּךְ עָלֶיהָ נֶסֶךְ וַיִּצֹק עָלֶיהָ שָׁמֶן",
+"Letterale dall’ebraico"
+]
+],
+"Anche Giacobbe erige una pietra e ci versa sopra. E anche in Genesi 4 le arti nascono in una linea di famiglia: la città, gli strumenti musicali, il metallo.",
+"Giacobbe versa olio e una libagione, non sangue. Le liste di inventori erano comuni anche fra i Greci.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Misor e Sydyk, facile da sciogliere e giusto",
+1,
+1,
+"Prep. ev. 1,10,13-14",
+"Due fratelli con nomi semitici trasparenti. Da Misor nasce Taautos, che trova la scrittura.",
+[
+[
+"Eusebio, Prep. ev. 1,10,13-14",
+"Da questi nacquero Misor e Sydyk, cioè facile da sciogliere e giusto. Questi trovarono l’uso del sale. Da Misor Taautos, che trovò la scrittura dei primi elementi; gli Egizi lo chiamarono Thouth, gli Alessandrini Thoth, gli Elleni Hermes.",
+"ἀπὸ τούτων γενέσθαι Μισὼρ καὶ Συδὺκ, τουτ’ ἐστιν εὔλυτον καὶ δίκαιον. οὗτοι τὴν τοῦ ἁλὸς χρῆσιν εὗρον. ἀπὸ Μισὼρ Τάαυτος, ὃς εὗρε τὴν τῶν πρώτων στοιχείων γραφήν· ὃν Αἰγύπτιοι μὲν Θωὺθ, Ἀλεξανδρεῖς δὲ Θὼθ, Ἕλληνες δὲ Ἑρμῆν ἐκάλεσαν",
+"Letterale dal greco"
+],
+[
+"Genesi 14,18",
+"E Malki-Tzedek, re di Shalem, fece uscire pane e vino, ed egli [era] kohen [addetto all’altare] di El Elyon [che sta in alto].",
+"וּמַלְכִּי צֶדֶק מֶלֶךְ שָׁלֵם הוֹצִיא לֶחֶם וָיָיִן וְהוּא כֹהֵן לְאֵל עֶלְיוֹן",
+"Letterale dall’ebraico"
+]
+],
+"Sydyk ha la stessa radice di tzedek [giusto, giustizia], che è anche nel nome di Malki-Tzedek. Misor è vicino a mishor [piano, equità] e all’accadico misharu. La coppia dei due nomi è nota in Mesopotamia.",
+"Che Malki-Tzedek voglia dire «il mio re è [il dio] Tzedek» è solo un’ipotesi. Il testo non nomina Melchisedek.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Sydyk e i paralleli",
+"https://en.wikipedia.org/wiki/Sydyk"
+]
+]
+],
+[
+"Elioun, l’Altissimo, padre di Cielo e Terra",
+2,
+1,
+"Prep. ev. 1,10,14-15",
+"Elioun vive vicino a Biblo con Berouth. I loro figli sono Ouranos [cielo] e Ge [terra]. Elioun muore in uno scontro con le fiere ed è consacrato.",
+[
+[
+"Eusebio, Prep. ev. 1,10,14-15",
+"Al tempo di questi nasce un certo Elioun, chiamato Hypsistos [il più alto], e una femmina detta Berouth; e abitavano intorno a Byblos. Da loro è generato Epigeios [sopra la terra], Autochthon [nato dal suolo], che poi chiamarono Ouranos [cielo]. […] A lui nasce una sorella dai suddetti, che fu chiamata Ge [terra]. […] Il padre di questi, Hypsistos, morto in uno scontro con fiere, fu consacrato, e a lui i figli compirono libagioni e thysiai [offerte bruciate].",
+"κατὰ τούτους γίνεταί τις Ἐλιοῦν καλούμενος Ὕψιστος, καὶ θήλεια λεγομένη Βηρούθ· οἳ καὶ κατῴκουν περὶ Βύβλον. ἐξ ὧν γεννᾶται Ἐπίγειος αὐτόχθων, ὃν ὕστερον ἐκάλεσαν Οὐρανόν … γεννᾶται δὲ τούτῳ ἀδελφὴ ἐκ τῶν προειρημένων, ἣ καὶ ἐκλήθη Γῆ … ὁ δὲ τούτων πατὴρ ὁ Ὕψιστος ἐν συμβολῇ θηρίων τελευτήσας ἀφιερώθη, ᾧ χοὰς καὶ θυσίας οἱ παῖδες ἐτέλεσαν",
+"Letterale dal greco"
+],
+[
+"Genesi 14,19",
+"E lo benedisse [barakh: augurare prosperità] e disse: benedetto [barukh: reso prospero] Abram da El Elyon [che sta in alto], che acquisì [oppure: creò] cieli e terra.",
+"וַיְבָרְכֵהוּ וַיֹּאמַר בָּרוּךְ אַבְרָם לְאֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ",
+"Letterale dall’ebraico"
+]
+],
+"Elioun è Elyon, e Hypsistos è la parola con cui la Bibbia greca traduce Elyon. In Genesi 14,19 El Elyon è colui «che acquisì cieli e terra»: qui Elioun è il padre di Cielo e Terra.",
+"In Genesi El ed Elyon sono uniti in un solo nome, qui sono nonno e nipote. Il testo non dice che Elioun abbia creato il mondo, che esisteva già. È una persona che muore.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb"
+]
+]
+],
+[
+"El è Kronos, figlio di Cielo e Terra",
+2,
+1,
+"Prep. ev. 1,10,16",
+"Ouranos sposa la sorella Ge e ha quattro figli: El, che è anche Kronos, Baitylos, Dagon e Atlas.",
+[
+[
+"Eusebio, Prep. ev. 1,10,16",
+"Ouranos [cielo], ricevuto il comando del padre, prende in nozze la sorella Ge [terra] e fa da lei quattro figli: Elos, che è anche Kronos, e Baitylos, e Dagon, che è Siton [grano], e Atlas.",
+"παραλαβὼν δὲ ὁ Οὐρανὸς τὴν τοῦ πατρὸς ἀρχὴν ἄγεται πρὸς γάμον τὴν ἀδελφὴν Γῆν, καὶ ποιεῖται ἐξ αὐτῆς παῖδας τέσσαρας, Ἦλον, τὸν καὶ Κρόνον, καὶ Βαίτυλον καὶ Δαγὼν, ὅς ἐστι Σιτὼν, καὶ Ἄτλαντα",
+"Letterale dal greco"
+]
+],
+"El è un individuo, con un nonno, dei genitori e dei fratelli. Baitylos suona come bet-El [casa di El], e «El di Bet-El» è una figura anche in Genesi 31,13. Dagon è il dio dei Filistei in 1 Samuele 5: in ebraico dagan vuol dire grano, come dice il testo.",
+"A Ugarit El sta in cima alla famiglia degli dèi, senza un padre nominato. Kronos per El è una scelta greca. L’ordine delle generazioni somiglia a quello dei re del cielo ittiti (sezione 8).",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Demarous e i due padri di Baal",
+2,
+1,
+"Prep. ev. 1,10,18-19 e 1,10,31",
+"Una donna incinta di Ouranos viene data in sposa a Dagon. Il bambino, Demarous, è figlio di Ouranos ma nasce nella casa di Dagon. Più avanti è chiamato Zeus Demarous, e regna sulla terra per volere di El.",
+[
+[
+"Eusebio, Prep. ev. 1,10,18-19",
+"Fu presa nella battaglia anche l’amata compagna di letto di Ouranos, che era incinta, e Kronos la dà in nozze a Dagon. Ella partorisce presso di lui ciò che portava nel ventre da Ouranos, e lo chiamò Demarous.",
+"ἑάλω δὲ καὶ ἐν τῇ μάχῃ ἡ ἐπέραστος τοῦ Οὐρανοῦ σύγκοιτος ἐγκύμων οὖσα, ἣν ἐκδίδωσιν ὁ Κρόνος Δαγῶνι πρὸς γάμον. τίκτει δὲ τούτῳ ὃ κατὰ γαστρὸς ἐξ Οὐρανοῦ ἔφερεν, ὃ καὶ ἐκάλεσε Δημαροῦν",
+"Letterale dal greco"
+],
+[
+"Ugarit, KTU 1.4, VII 38-39",
+"Nemici di Hadd, perché temete? Perché temete l’arma di Dmrn?",
+"ib hdt lm tḫš lm tḫš nṯq dmrn",
+"Letterale dall’ugaritico"
+]
+],
+"Dmrn è un titolo di Baal a Ugarit, oltre mille anni prima. E a Ugarit Baal è detto sia figlio di Dagan sia figlio di El: qui c’è un racconto che spiega come un dio possa avere due padri. È una delle prove più forti che Filone usa tradizioni antiche.",
+"Il racconto dei due padri non è nelle tavolette, dove i due nomi stanno solo uno accanto all’altro (sezione 13). Il padre qui è Ouranos, non El. La riga ugaritica è letta in più modi.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ugaritico, Copenhagen Ugaritic Corpus",
+"https://github.com/DT-UCPH/cuc"
+]
+]
+],
+[
+"Mouth, la morte, figlio di El",
+2,
+1,
+"Prep. ev. 1,10,34",
+"El consacra un figlio morto, avuto da Rhea. I Fenici lo chiamano Morte.",
+[
+[
+"Eusebio, Prep. ev. 1,10,34",
+"E non molto dopo consacra un altro suo figlio, [avuto] da Rhea, chiamato Mouth, morto. Questo i Fenici lo chiamano Thanatos [morte] e Plouton.",
+"καὶ μετ’ οὐ πολὺ ἕτερον αὐτοῦ παῖδα ἀπὸ Ῥέας ὀνομαζόμενον Μοὺθ ἀποθανόντα ἀφιεροῖ. Θάνατον δὲ τοῦτον καὶ Πλούτωνα Φοίνικες ὀνομάζουσι",
+"Letterale dal greco"
+]
+],
+"A Ugarit Mot, la morte, è figlio di El: stesso nome e stesso padre. In ebraico la parola è mavet.",
+"A Ugarit Mot è un dio potente che inghiotte Baal, qui è solo un figlio morto.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Mot",
+"https://en.wikipedia.org/wiki/Mot_(god)"
+]
+]
+],
+[
+"Astarte, Rhea e Dione, sorelle e spose di El",
+2,
+1,
+"Prep. ev. 1,10,22",
+"Ouranos in fuga manda tre figlie a uccidere El con l’inganno. El le prende e le sposa.",
+[
+[
+"Eusebio, Prep. ev. 1,10,22",
+"Ouranos, essendo in fuga, manda di nascosto sua figlia Astarte, parthenos [ragazza non sposata], con altre due sue sorelle, Rhea e Dione, a uccidere Kronos con inganno; e Kronos, prese[le], le fece spose legittime, pur essendo [sue] sorelle.",
+"Οὐρανὸς ἐν φυγῇ τυγχάνων θυγατέρα αὐτοῦ παρθένον Ἀστάρτην μεθ’ ἑτέρων ἀδελφῶν αὐτῆς δύο, Ῥέας καὶ Διώνης, δόλῳ τὸν Κρόνον ἀνελεῖν ὑποπέμπει· ἃς καὶ ἑλὼν ὁ Κρόνος κουριδίας γαμετὰς ἀδελφὰς οὔσας ἐποιήσατο",
+"Letterale dal greco"
+]
+],
+"Astarte è Ashtoret, dea dei Sidoni in 1 Re 11,5. Più avanti El dà Biblo a Baaltis, «che è anche Dione»: la «signora di Biblo».",
+"Rhea e Dione sono nomi greci. Quale dea fenicia ci sia sotto Rhea il testo non lo dice, e l’accostamento con Athirat o Ashera resta un’ipotesi.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Gli Eloeim, alleati di El",
+3,
+1,
+"Prep. ev. 1,10,20",
+"Quelli che combattono con El contro il padre prendono il nome da lui: Eloeim. È la parola ebraica elohim, scritta in greco, usata per un gruppo di persone.",
+[
+[
+"Eusebio, Prep. ev. 1,10,20",
+"E gli alleati di Elos, [cioè] di Kronos, furono soprannominati Eloeim, come sarebbero Kronioi [quelli di Kronos] questi, che erano detti [così] da Kronos.",
+"οἱ δὲ σύμμαχοι Ἤλου τοῦ Κρόνου Ἐλωεὶμ ἐπεκλήθησαν, ὡς ἂν Κρόνιοι οὗτοι ἦσαν οἱ λεγόμενοι ἐπὶ Κρόνου",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 11,6,20",
+"Proprio questo, secondo cui [noi] nominiamo theos [dio], [gli Ebrei] lo chiamano Eloeim, da El, a quanto sembra; e questo lo interpretano forza e potenza.",
+"αὐτὸ δὲ τοῦτο καθ’ ὃ θεὸν ὀνομάζομεν Ἐλωεὶμ καλοῦσι, παρὰ τὸ ἢλ, ὡς ἔοικε· τοῦτο δὲ ἑρμηνεύουσιν ἰσχὺν καὶ δύναμιν",
+"Letterale dal greco"
+],
+[
+"Salmi 82,1",
+"Canto, di Asaf. Elohim sta nell’assemblea di El; in mezzo agli elohim giudica.",
+"מִזְמוֹר לְאָסָף אֱלֹהִים נִצָּב בַּעֲדַת אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט",
+"Letterale dall’ebraico"
+]
+],
+"Per lo studio di El ed Elohim è il passo più importante. Eloeim qui è un plurale vero: molti, distinti da El e schierati con lui. Il Salmo 82 mette elohim nell’assemblea di El. Eusebio, in un altro libro della stessa opera, scrive con le stesse lettere la parola ebraica per dio.",
+"È un racconto fenicio, scritto in greco in età romana: non dice che cosa volesse dire elohim in Genesi. Che il nome venga da El lo dicono Filone, con Kronos, ed Eusebio: l’origine della parola è discussa. Nella Bibbia Elohim, detto del Dio d’Israele, regge di solito verbi al singolare.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb"
+]
+]
+],
+[
+"El prende il regno al padre",
+3,
+1,
+"Prep. ev. 1,10,18 e 1,10,29",
+"El caccia Ouranos con la guerra e prende il regno. Trentadue anni dopo gli tende un agguato e lo mutila.",
+[
+[
+"Eusebio, Prep. ev. 1,10,18",
+"E così Kronos, scontratosi in guerra con Ouranos, lo cacciò dal comando e ricevette il regno.",
+"καὶ οὕτω Κρόνος τὸν Οὐρανὸν πολέμῳ συμβαλὼν τῆς ἀρχῆς ἤλασε καὶ τὴν βασιλείαν διεδέξατο",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 1,10,29",
+"Nel trentaduesimo anno del suo dominio e regno Elos, cioè Kronos, teso un agguato a Ouranos suo padre in un certo luogo in mezzo alla terra, e presolo in mano, gli taglia le parti vergognose, vicino a sorgenti e fiumi.",
+"ἔτει δὲ τριακοστῷ δευτέρῳ τῆς ἑαυτοῦ κρατήσεως καὶ βασιλείας ὁ Ἦλος, τοῦτ’ ἔστιν ὁ Κρόνος, Οὐρανὸν τὸν πατέρα λοχήσας ἐν τόπῳ τινὶ μεσογείῳ καὶ λαβὼν ὑποχείριον ἐκτέμνει αὐτοῦ τὰ αἰδοῖα, σύνεγγυς πηγῶν τε καὶ ποταμῶν",
+"Letterale dal greco"
+]
+],
+"La Bibbia non ha un racconto così. Il confronto è con Kumarbi, che morde i genitali di Anu nel testo ittita, e con Kronos in Esiodo. Le tavolette sono nella sezione 8.",
+"A Ugarit El è anziano e padre, e non è stato trovato un racconto in cui mutila il proprio. Filone può avere unito tradizioni diverse.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"El assegna le terre agli dèi",
+3,
+1,
+"Prep. ev. 1,10,31-32, 1,10,35 e 1,10,38",
+"El gira il mondo e distribuisce i paesi: l’Attica ad Atena, Biblo a Baaltis, Beirut a Poseidone e ai Cabiri, l’Egitto a Taautos. Sulla terra regnano Astarte, Zeus Demarous e Adodos, per suo volere.",
+[
+[
+"Eusebio, Prep. ev. 1,10,31-32",
+"Astarte la grandissima e Zeus Demarous e Adodos, re degli dèi, regnavano sulla terra per volere di Kronos. […] E Kronos, girando la terra abitata, dà ad Athena, sua figlia, il regno dell’Attica.",
+"Ἀστάρτη δὲ ἡ μεγίστη καὶ Ζεὺς Δημαροῦς καὶ Ἄδωδος βασιλεὺς θεῶν ἐβασίλευον τῆς χώρας Κρόνου γνώμῃ … καὶ ὁ Κρόνος δὲ περιιὼν τὴν οἰκουμένην Ἀθηνᾷ τῇ ἑαυτοῦ θυγατρὶ δίδωσι τῆς Ἀττικῆς τὴν βασιλείαν",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 1,10,35",
+"E dopo queste cose Kronos dà la città di Byblos alla thea [dea] Baaltis, che è anche Dione, e Berytos [Beirut] a Poseidon e ai Kabeiroi.",
+"καὶ ἐπὶ τούτοις ὁ Κρόνος Βύβλον μὲν τὴν πόλιν θεᾷ Βααλτίδι, τῇ καὶ Διώνῃ, δίδωσι, Βηρυτὸν δὲ Ποσειδῶνι καὶ Καβείροις",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 1,10,38",
+"E Kronos, venuto nella terra del sud, diede tutto l’Egitto a theos [dio] Tauthos [Taautos], perché diventasse suo regno.",
+"ἐλθὼν δὲ ὁ Κρόνος εἰς νότου χώραν ἅπασαν τὴν Αἴγυπτον ἔδωκε θεῷ Ταυθῷ, ὅπως βασίλειον αὐτῷ γένηται",
+"Letterale dal greco"
+],
+[
+"Deuteronomio 32,8-9 (Qumran, 4Q37)",
+"Quando Elyon diede in eredità le nazioni […] fissò i confini dei popoli secondo il numero dei figli di Elohim. Perché parte di YHWH [è] il suo popolo.",
+"בהנחל עליון גוים … יצב גבלת עמים למספר בני אלוהים כי חלק יהוה עמו",
+"Letterale dall’ebraico"
+]
+],
+"È il parallelo più diretto con Deuteronomio 32,8-9: un dio più alto dà a ogni figura divina un popolo o un paese. Adodos è Hadad, il dio della tempesta.",
+"In Deuteronomio chi divide è Elyon, qui è El. E Deuteronomio parla di popoli, Filone soprattutto di città e paesi.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+]
+]
+],
+[
+"Il figlio unico offerto da El",
+4,
+0,
+"Prep. ev. 4,16,11, e anche 1,10,44",
+"Nel pericolo grave chi governava dava alla morte il figlio più amato, come riscatto. El, re del paese, veste da re il suo figlio unico, prepara un altare e lo sgozza.",
+[
+[
+"Eusebio, Prep. ev. 4,16,11 (il costume)",
+"Era costume per gli antichi, nelle grandi sventure dei pericoli, che quelli che dominavano una città o un popolo, invece della distruzione di tutti, dessero allo sgozzamento il più amato dei figli, riscatto ai daimones [potenze] che puniscono.",
+"Ἔθος ἦν τοῖς παλαιοῖς ἐν ταῖς μεγάλαις συμφοραῖς τῶν κινδύνων ἀντὶ τῆς πάντων φθορᾶς τὸ ἠγαπημένον τῶν τέκνων τοὺς κρατοῦντας ἢ πόλεως ἢ ἔθνους εἰς σφαγὴν ἐπιδιδόναι, λύτρον τοῖς τιμωροῖς δαίμοσι",
+"Letterale dal greco"
+],
+[
+"Eusebio, Prep. ev. 4,16,11 (El)",
+"Kronos dunque, che i Fenici chiamano El, regnando sulla terra, e poi dopo la fine della vita consacrato nell’astro di Kronos, avendo da una nymphe [giovane sposa] del luogo, detta Anobret, un figlio unico, che per questo chiamavano Ieoud, […] ornato il figlio di veste regale e preparato un bomos [altare], lo sgozzò in offerta.",
+"Κρόνος τοίνυν, ὃν οἱ Φοίνικες Ἢλ προσαγορεύουσι, βασιλεύων τῆς χώρας, καὶ ὕστερον μετὰ τὴν τοῦ βίου τελευτὴν εἰς τὸν τοῦ Κρόνου ἀστέρα καθιερωθεὶς, ἐξ ἐπιχωρίας νύμφης Ἀνωβρὲτ λεγομένης υἱὸν ἔχων μονογενῆ, ὃν διὰ τοῦτο Ἰεοὺδ ἐκάλουν … βασιλικῷ κοσμήσας σχήματι τὸν υἱὸν, βωμόν τε κατασκευασάμενος κατέθυσε",
+"Letterale dal greco"
+],
+[
+"Genesi 22,2",
+"E disse: prendi, ti prego, tuo figlio, il tuo unico, che hai amato, Isacco, e va’ per te alla terra di Moria, e fallo salire là in olah [olah: ciò che sale] su uno dei monti che dirò a te.",
+"וַיֹּאמֶר קַח נָא אֶת בִּנְךָ אֶת יְחִידְךָ אֲשֶׁר אָהַבְתָּ אֶת יִצְחָק וְלֶךְ לְךָ אֶל אֶרֶץ הַמֹּרִיָּה וְהַעֲלֵהוּ שָׁם לְעֹלָה עַל אַחַד הֶהָרִים אֲשֶׁר אֹמַר אֵלֶיךָ",
+"Letterale dall’ebraico"
+],
+[
+"2 Re 3,27",
+"E prese il suo figlio primogenito, che avrebbe regnato dopo di lui, e lo fece salire in olah [olah: ciò che sale] sulla muraglia; e fu una grande ira su Israele, e partirono da lui e tornarono alla terra.",
+"וַיִּקַּח אֶת בְּנוֹ הַבְּכוֹר אֲשֶׁר יִמְלֹךְ תַּחְתָּיו וַיַּעֲלֵהוּ עֹלָה עַל הַחֹמָה וַיְהִי קֶצֶף גָּדוֹל עַל יִשְׂרָאֵל וַיִּסְעוּ מֵעָלָיו וַיָּשֻׁבוּ לָאָרֶץ",
+"Letterale dall’ebraico"
+]
+],
+"Genesi 22 usa le stesse due qualità: il figlio è yachid [unico] ed è amato. Ieoud è spiegato dal testo come «figlio unico», e alcuni lo riportano a yachid. In 2 Re 3,27 il re di Moab fa proprio questo, sotto assedio.",
+"In Genesi 22 Isacco non muore, e chi offre è un uomo, non El. Il passo sta due volte in Eusebio: nel libro 4 è detto preso dal primo libro di Filone, e il nome è Ieoud; nel libro 1 l’edizione usata stampa Iedoud. In 1,10,33 la causa è una peste, qui una guerra.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb"
+]
+]
+],
+[
+"El si circoncide, e con lui gli alleati",
+4,
+1,
+"Prep. ev. 1,10,33",
+"Durante una peste El offre il figlio unico al padre Ouranos, si circoncide e obbliga i suoi alleati a farlo.",
+[
+[
+"Eusebio, Prep. ev. 1,10,33",
+"Venuta una peste e una distruzione, Kronos offre per intero nel fuoco il proprio figlio unico a Ouranos suo padre, e si circoncide le parti vergognose, avendo costretto a fare la stessa cosa anche gli alleati [che erano] con lui.",
+"λοιμοῦ δὲ γενομένου καὶ φθορᾶς τὸν ἑαυτοῦ μονογενῆ υἱὸν Κρόνος Οὐρανῷ τῷ πατρὶ ὁλοκαρποῖ, καὶ τὰ αἰδοῖα περιτέμνεται, ταυτὸν ποιῆσαι καὶ τοὺς ἅμ’ αὐτῷ συμμάχους καταναγκάσας",
+"Letterale dal greco"
+],
+[
+"Genesi 17,23",
+"E prese Abramo Ismaele suo figlio e tutti i nati della sua casa e tutti gli acquistati col suo argento, ogni maschio tra gli uomini della casa di Abramo, e circoncise la carne del loro prepuzio nell’osso [proprio] di questo giorno, come aveva parlato con lui Elohim.",
+"וַיִּקַּח אַבְרָהָם אֶת יִשְׁמָעֵאל בְּנוֹ וְאֵת כָּל יְלִידֵי בֵיתוֹ וְאֵת כָּל מִקְנַת כַּסְפּוֹ כָּל זָכָר בְּאַנְשֵׁי בֵּית אַבְרָהָם וַיָּמָל אֶת בְּשַׂר עָרְלָתָם בְּעֶצֶם הַיּוֹם הַזֶּה כַּאֲשֶׁר דִּבֶּר אִתּוֹ אֱלֹהִים",
+"Letterale dall’ebraico"
+]
+],
+"Lo schema è quello di Genesi 17: il capo circoncide sé e tutti quelli che stanno con lui. Gli alleati di El sono quelli chiamati prima Eloeim.",
+"In Genesi la circoncisione è il segno di un patto, qui segue una peste. Quale racconto venga prima non si può dire dal testo.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb"
+]
+]
+],
+[
+"Le pietre animate, baitylia",
+4,
+1,
+"Prep. ev. 1,10,23",
+"Ouranos fabbrica pietre che hanno in sé un soffio di vita.",
+[
+[
+"Eusebio, Prep. ev. 1,10,23",
+"E ancora, dice, theos [dio] Ouranos ideò i baitylia, avendo fabbricato pietre empsychoi [che hanno in sé respiro, vita].",
+"ἔτι δὲ (φησὶν) ἐπενόησε θεὸς Οὐρανὸς βαιτύλια, λίθους ἐμψύχους μηχανησάμενος",
+"Letterale dal greco"
+],
+[
+"Genesi 28,22",
+"E questa pietra che ho posto [come] stele sarà casa di Elohim, e tutto ciò che darai a me, decimare lo decimerò per te.",
+"וְהָאֶבֶן הַזֹּאת אֲשֶׁר שַׂמְתִּי מַצֵּבָה יִהְיֶה בֵּית אֱלֹהִים וְכֹל אֲשֶׁר תִּתֶּן לִי עַשֵּׂר אֲעַשְּׂרֶנּוּ לָךְ",
+"Letterale dall’ebraico"
+]
+],
+"Baitylion suona come bet-El [casa di El]. Giacobbe, proprio a Bet-El, dice che la pietra «sarà casa di Elohim».",
+"L’origine della parola greca da bet-El è molto ripetuta ma non certa. Il testo non dice che cosa facessero queste pietre.",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb"
+]
+]
+],
+[
+"El con quattro occhi e quattro ali",
+4,
+1,
+"Prep. ev. 1,10,36-37",
+"Taautos disegna le insegne del regno di El: occhi davanti e dietro, alcuni aperti e altri chiusi, e quattro ali, due in volo e due abbassate. Gli altri dèi hanno due ali.",
+[
+[
+"Eusebio, Prep. ev. 1,10,36-37",
+"Ideò anche per Kronos, [come] insegne di regno, quattro occhi dalle parti davanti e da quelle dietro, […] due che quietamente si chiudevano, e sulle spalle quattro ali, due come in volo, due come abbassate. Il segno era questo: Kronos vedeva dormendo, e dormiva da sveglio; e per le ali allo stesso modo, che riposando volava e volando riposava. Agli altri theoi [dèi] due ali ciascuno sulle spalle, come [a dire] che volavano insieme a Kronos.",
+"ἐπενόησε δὲ καὶ τῷ Κρόνῳ παράσημα βασιλείας ὄμματα τέσσαρα ἐκ τῶν ἐμπροσθίων καὶ ὀπισθίων μερῶν, … δύο δὲ ἡσυχῆ μύοντα, καὶ ἐπὶ τῶν ὤμων πτερὰ τέσσαρα, δύο μὲν ὡς ἱπτάμενα, δύο δὲ ὡς ὑφειμένα. τὸ δὲ σύμβολον ἦν, ἐπειδὴ Κρόνος κοιμώμενος ἔβλεπε, καὶ ἐγρηγορὼς ἐκοιμᾶτο· καὶ ἐπὶ τῶν πτερῶν ὁμοίως, ὅτι ἀναπαυόμενος ἔπτατο καὶ ἱπτάμενος ἀνεπαύετο. τοῖς δὲ λοιποῖς θεοῖς δύο ἑκάστῳ πτερώματα ἐπὶ τῶν ὤμων, ὡς ὅτι δὴ συνίπταντο τῷ Κρόνῳ",
+"Letterale dal greco"
+],
+[
+"Ezechiele 1,6",
+"E quattro volti a ciascuno, e quattro ali a ciascuno di loro.",
+"וְאַרְבָּעָה פָנִים לְאֶחָת וְאַרְבַּע כְּנָפַיִם לְאַחַת לָהֶם",
+"Letterale dall’ebraico"
+],
+[
+"Ezechiele 1,18",
+"E i loro cerchi: altezza a loro e timore a loro; e i loro cerchi pieni di occhi intorno, a loro quattro.",
+"וְגַבֵּיהֶן וְגֹבַהּ לָהֶם וְיִרְאָה לָהֶם וְגַבֹּתָם מְלֵאֹת עֵינַיִם סָבִיב לְאַרְבַּעְתָּן",
+"Letterale dall’ebraico"
+]
+],
+"Quattro ali, occhi in ogni parte, un movimento che non ha bisogno di voltarsi: sono i tratti dei viventi e delle ruote di Ezechiele.",
+"In Ezechiele le ali e gli occhi sono di chi porta il trono, non di chi vi siede. Qui sono immagini disegnate, e il testo stesso le spiega come segni. Il greco ha una lacuna dopo «dietro».",
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb"
+]
+]
+]
+]
+}

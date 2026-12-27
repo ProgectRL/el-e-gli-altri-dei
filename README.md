@@ -1,6 +1,6 @@
 # El e gli altri dèi
 
-El, Elohim, Elyon e YHWH nei testi antichi: Bibbia ebraica, Qumran, apocrifi, iscrizioni, testi egiziani, tavolette cuneiformi, testi indiani e Omero.
+El, Elohim, Elyon e YHWH nei testi antichi: Bibbia ebraica, Qumran, apocrifi, iscrizioni, testi egiziani, tavolette cuneiformi, testi indiani, Omero e la storia fenicia di Sancuniatone.
 
 **Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6.**
 
@@ -24,6 +24,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Tavolette di Ugarit (in `parentele.json`) | [Copenhagen Ugaritic Corpus](https://github.com/DT-UCPH/cuc) | CC BY-NC 4.0 |
 | Testi egiziani (in `creazione.json`) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes), dal Thesaurus Linguae Aegyptiae | CC BY-SA 4.0 |
 | Enuma Elish (in `creazione.json`) | [electronic Babylonian Library](https://www.ebl.lmu.de/corpus/L/1/2) | CC BY-NC-SA 4.0 |
+| Eusebio, Praeparatio evangelica (in `sancuniatone.json` e `parentele.json`) | [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek), ed. Dindorf 1867, con correzioni | CC BY-SA 4.0 |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
