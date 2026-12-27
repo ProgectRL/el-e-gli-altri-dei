@@ -21,6 +21,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Pseudepigrafi (in `apocrifi.json`) | [Online Critical Pseudepigrapha](https://pseudepigrapha.org/) | CC BY 4.0 |
 | Siracide ebraico (`siracide.json`) | [bensira-xml](https://github.com/metz-theolab/bensira-xml), Rey e Reymond 2024 | CC BY-SA 4.0 |
 | Luca 1,32 e Atti 28,11 (in `parentele.json`) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
+| Tavolette di Ugarit (in `parentele.json`) | [Copenhagen Ugaritic Corpus](https://github.com/DT-UCPH/cuc) | CC BY-NC 4.0 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
 I dati sono stati scelti, riordinati, classificati e in parte tradotti per questo progetto. I dati BY-NC compaiono anche in altri file, quindi il sito nel suo insieme va usato **senza scopo di lucro**.
