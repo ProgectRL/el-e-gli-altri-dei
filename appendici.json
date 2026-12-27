@@ -1,0 +1,1971 @@
+{
+"o": [
+[
+"Adam",
+"essere umano",
+89,
+15
+],
+[
+"Atzabbim",
+"figure modellate",
+1,
+-1
+],
+[
+"Bohu",
+"vuoto e deserto",
+1,
+19
+],
+[
+"Chashmal",
+"metallo lucente",
+1,
+-1
+],
+[
+"Chesed",
+"lealtà, favore",
+50,
+35
+],
+[
+"Elyon",
+"che sta in alto",
+31,
+3
+],
+[
+"Gillulim",
+"insulto: blocchi, o sterco",
+2,
+-1
+],
+[
+"Kavod",
+"peso, importanza",
+37,
+8
+],
+[
+"Kehunnah",
+"compito di kohen",
+2,
+-1
+],
+[
+"Keruv",
+"essere alato",
+4,
+27
+],
+[
+"Keruvim",
+"esseri alati",
+10,
+27
+],
+[
+"Kohanim",
+"addetti all’altare",
+40,
+-1
+],
+[
+"Kohen",
+"addetto all’altare",
+27,
+-1
+],
+[
+"Malakh",
+"messaggero",
+21,
+11
+],
+[
+"Malakhim",
+"messaggeri",
+10,
+11
+],
+[
+"Miqdash",
+"luogo riservato",
+7,
+-1
+],
+[
+"Miqdashim",
+"luoghi riservati",
+2,
+-1
+],
+[
+"Mizbeach",
+"luogo dove si sgozza",
+40,
+-1
+],
+[
+"Mizbechot",
+"luoghi dove si sgozza",
+10,
+-1
+],
+[
+"Navi",
+"chi parla per un altro",
+27,
+-1
+],
+[
+"Nazir",
+"messo da parte",
+3,
+-1
+],
+[
+"Nefashot",
+"gole, respiri, vite",
+7,
+12
+],
+[
+"Nefesh",
+"gola, respiro, vita",
+79,
+12
+],
+[
+"Neum",
+"detto, dichiarazione",
+30,
+-1
+],
+[
+"Neviah",
+"donna che parla per un altro",
+1,
+-1
+],
+[
+"Neviim",
+"chi parla per un altro",
+19,
+-1
+],
+[
+"Olah",
+"ciò che sale",
+11,
+-1
+],
+[
+"Olam",
+"tempo indefinito, lontano",
+82,
+22
+],
+[
+"Olot",
+"ciò che sale",
+17,
+-1
+],
+[
+"Qaddishin",
+"separati, distinti",
+8,
+36
+],
+[
+"Qadosh",
+"separato, distinto",
+32,
+36
+],
+[
+"Qedoshim",
+"separati, distinti; separato, distinto; aggettivo plurale",
+11,
+36
+],
+[
+"Qodashim",
+"cose riservate, messe a parte",
+10,
+-1
+],
+[
+"Qodesh",
+"ciò che è riservato, messo a parte; ciò che è tenuto separato per lui",
+38,
+-1
+],
+[
+"Raqia",
+"lastra distesa, battuta",
+9,
+-1
+],
+[
+"Ruach",
+"vento, soffio",
+66,
+9
+],
+[
+"Ruchot",
+"venti, soffi",
+3,
+9
+],
+[
+"Satan",
+"avversario",
+9,
+26
+],
+[
+"Shabbat",
+"cessazione, riposo",
+6,
+-1
+],
+[
+"Shabbatot",
+"cessazioni, riposi",
+4,
+-1
+],
+[
+"Sheol",
+"luogo dei morti",
+7,
+25
+],
+[
+"Tehom",
+"acque profonde",
+4,
+20
+],
+[
+"Tehomot",
+"acque profonde, abissi",
+1,
+20
+],
+[
+"Tohu",
+"vuoto",
+2,
+19
+],
+[
+"Tzevaot",
+"schiere",
+87,
+7
+],
+[
+"Zevach",
+"animale sgozzato",
+7,
+-1
+],
+[
+"Zevachim",
+"animali sgozzati",
+13,
+-1
+]
+],
+"i": [
+[
+"aron",
+"arca",
+"cassa",
+55,
+-1
+],
+[
+"avon",
+"colpa, colpe",
+"stortura, deviazione",
+18,
+-1
+],
+[
+"bara",
+"crea, creati, creato, creatore, creò",
+"formare; senso discusso",
+15,
+18
+],
+[
+"barakh",
+"benedetto, benedica, benedice, benedici, benedirai, benedire, benedirà, benedirò, benedisse, benedissero, benedissi, benedite",
+"augurare prosperità / augurare prosperità; o assegnare una quota / far prosperare / far prosperare; o assegnare una quota / lodare, ringraziare",
+58,
+-1
+],
+[
+"barukh",
+"benedetta, benedetto",
+"lodato / reso prospero",
+26,
+-1
+],
+[
+"berakhah",
+"benedizione, benedizioni",
+"augurio di prosperità; o quota assegnata / dono / dono; o quota ceduta / lode / prosperità / prosperità; o quota assegnata",
+17,
+-1
+],
+[
+"chanan",
+"grazia",
+"trattare con favore",
+17,
+-1
+],
+[
+"chasid",
+"fedele, fedeli",
+"chi pratica chesed",
+5,
+-1
+],
+[
+"chata",
+"sbaglia, sbagliare, sbagliarono, sbagliasti, sbagliate, sbagliato, sbaglierò, sbagliò",
+"mancare il bersaglio",
+34,
+-1
+],
+[
+"chattat",
+"sbagli, sbaglio",
+"mancanza, bersaglio mancato",
+19,
+-1
+],
+[
+"chen",
+"grazia",
+"favore",
+5,
+-1
+],
+[
+"cherem",
+"distruzione",
+"tolto a ogni uso",
+8,
+-1
+],
+[
+"chet",
+"sbaglio",
+"mancanza, bersaglio mancato",
+2,
+-1
+],
+[
+"chillel",
+"profanai, profanando, profanato, profanerai, profaneranno, profaneresti, profanerà",
+"rendere comune",
+8,
+-1
+],
+[
+"emet",
+"verità",
+"ciò che è saldo",
+21,
+-1
+],
+[
+"emunah",
+"fedeltà",
+"saldezza",
+5,
+-1
+],
+[
+"goel",
+"riscattatore",
+"parente che riscatta",
+4,
+-1
+],
+[
+"heemin",
+"credeste, credete, credettero, crediate",
+"ritenere saldo, fidarsi",
+8,
+-1
+],
+[
+"hekhal",
+"palazzo",
+"grande casa, di re o di dèi",
+16,
+-1
+],
+[
+"hitpallel",
+"prega, pregai, pregammo, pregano, pregare, pregato, pregava, pregavo, pregheranno, pregherà, preghino, pregò",
+"chiedere, intercedere",
+28,
+-1
+],
+[
+"hoshia",
+"salva, salvaci, salvami, salvarci, salvare, salvarvi, salvati, salvato, salveranno, salverete, salverà, salverò, salvi, salvino",
+"soccorrere, liberare",
+42,
+-1
+],
+[
+"kipper",
+"espia, espiare, espiato",
+"coprire, ripulire",
+6,
+-1
+],
+[
+"kippurim",
+"espiazioni",
+"atti di copertura",
+1,
+-1
+],
+[
+"kofer",
+"espiazione",
+"riscatto pagato",
+1,
+-1
+],
+[
+"mashach",
+"unto",
+"spalmare d’olio",
+5,
+-1
+],
+[
+"mashiach",
+"unto",
+"spalmato d’olio",
+5,
+38
+],
+[
+"minchah",
+"offerta, offerte",
+"dono, tributo",
+13,
+-1
+],
+[
+"moshia",
+"salvatore",
+"chi soccorre",
+8,
+-1
+],
+[
+"nesekh",
+"libagione, libagioni",
+"versamento",
+6,
+-1
+],
+[
+"nezer",
+"consacrazione",
+"segno di separazione",
+2,
+-1
+],
+[
+"nibba",
+"profetizza, profetizzano, profetizzarono, profetizzava, profetizzavano, profetizzò",
+"agire da navi",
+8,
+-1
+],
+[
+"nicham",
+"penta, pente, pentirà, pentì",
+"cambiare proposito, dolersi",
+13,
+-1
+],
+[
+"paqad",
+"visita, visitare, visitato, visiterà, visito",
+"occuparsi di, chiedere conto",
+16,
+-1
+],
+[
+"pesach",
+"pasqua",
+"senso discusso, forse «passare oltre»",
+7,
+-1
+],
+[
+"pesha",
+"trasgressione, trasgressioni",
+"ribellione, rottura",
+6,
+-1
+],
+[
+"qetoret",
+"incenso",
+"ciò che fa fumo",
+5,
+-1
+],
+[
+"qitter",
+"incenso",
+"far fumare",
+5,
+-1
+],
+[
+"qosemim",
+"divinatori",
+"chi interroga le sorti",
+3,
+-1
+],
+[
+"shelamim",
+"paci",
+"senso discusso",
+5,
+-1
+],
+[
+"shiqqutz",
+"abominio",
+"cosa schifosa",
+2,
+-1
+],
+[
+"taher",
+"purificare, purificarono, purificassero, purificatevi, purificazione, purificherò",
+"ripulire",
+9,
+-1
+],
+[
+"tame",
+"impura, impure, impuri, impurità, impuro",
+"escluso dal qodesh",
+17,
+-1
+],
+[
+"tefillah",
+"preghiera",
+"richiesta",
+22,
+-1
+],
+[
+"teshuah",
+"salvezza",
+"soccorso, liberazione",
+3,
+-1
+],
+[
+"tevah",
+"arca",
+"cassa",
+2,
+-1
+],
+[
+"toevah",
+"abomini, abominio",
+"cosa ripugnante",
+14,
+-1
+],
+[
+"yesha",
+"salvezza",
+"soccorso, liberazione",
+19,
+-1
+],
+[
+"yeshuah",
+"salvezza, salvezze",
+"soccorso, liberazione",
+24,
+-1
+]
+],
+"f": [
+[
+8,
+[
+[
+"Trascrizione usata (in giapponese)",
+"https://siryoumemo.blog.shinobi.jp/%E8%B3%87%E6%96%99%E3%83%A1%E3%83%A2/ct1130",
+"Il sudore e le lacrime: dèi e uomini"
+],
+[
+"Edizione dei geroglifici, Chicago",
+"https://isac.uchicago.edu/node/3252",
+"Il sudore e le lacrime: dèi e uomini"
+],
+[
+"La formula in inglese",
+"https://en.wikipedia.org/wiki/Coffin_Texts",
+"Il sudore e le lacrime: dèi e uomini"
+],
+[
+"Testo egiziano, corpus AES",
+"https://github.com/simondschweitzer/aed-tei/blob/master/files/A2PTGDCYB5E4XK6OORW6V4QHOE.xml",
+"«È l’esistere dei remetj»: le lacrime del dio"
+],
+[
+"Testo egiziano, corpus AES",
+"https://github.com/simondschweitzer/aed-tei/blob/master/files/WHEOIX5P5ZAVVFU4BGO6OWASV4.xml",
+"Gli uomini usciti dall’occhio si ribellano"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb",
+"Gli uomini usciti dall’occhio si ribellano"
+],
+[
+"Testo egiziano, corpus AES",
+"https://github.com/simondschweitzer/aed-tei/blob/master/files/YZSISQLOINELTMJDPXQ45O5IUU.xml",
+"Il bestiame del dio, sue immagini"
+],
+[
+"Traduzione inglese e discussione",
+"https://sofiatopia.org/maat/merikare.htm",
+"Il bestiame del dio, sue immagini"
+],
+[
+"Testo egiziano, corpus AES",
+"https://github.com/simondschweitzer/aed-tei/blob/master/files/OMHRPP2KC5B5NNXEUP34OYYX44.xml",
+"Un solo dio crea la terra con gli uomini"
+],
+[
+"Testo egiziano, corpus AES",
+"https://github.com/simondschweitzer/aed-tei/blob/master/files/5JO44VJZERAB3HQUHMFSMNXH6I.xml",
+"L’uomo è argilla e paglia, il dio il suo costruttore"
+],
+[
+"Testo egiziano, corpus AES",
+"https://github.com/simondschweitzer/aed-tei/blob/master/files/ZVKMLQ6HKFCT5HS6NXDPME47FA.xml",
+"Khnum, il signore del tornio"
+],
+[
+"Esna 300 e 302, testo e traduzione inglese",
+"https://shemanefer-esna3.share.connect.posit.cloud/column-11-298-314.html",
+"Khnum costruisce uomini e dèi, nel tempio di Esna"
+],
+[
+"Esna 250",
+"https://bookdown.org/shemanefer/Esna3/column-7-247-256.html",
+"Khnum costruisce uomini e dèi, nel tempio di Esna"
+],
+[
+"Testo sumerico, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr112.htm",
+"Enki e Ninmah: argilla dalla cima dell’Abzu"
+],
+[
+"Testo sumerico, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section5/tr554.htm",
+"Il canto della zappa: l’uomo nello stampo dei mattoni"
+],
+[
+"Testo sumerico e accadico, SEAL",
+"https://seal.huji.ac.il/index.php/node/1600",
+"«Costruiamo l’umanità»: il sangue degli dèi Alla"
+],
+[
+"La tavoletta, CDLI",
+"https://cdli.earth/artifacts/282595",
+"«Costruiamo l’umanità»: il sangue degli dèi Alla"
+],
+[
+"George e Al-Rawi, Iraq 58 (1996)",
+"https://core.ac.uk/download/2784953.pdf",
+"Atrahasis: argilla, carne e sangue di un dio"
+],
+[
+"Testo accadico, eBL",
+"https://www.ebl.lmu.de/corpus/L/1/2",
+"Enuma Elish: dal sangue di Qingu"
+],
+[
+"Berosso sulla creazione, in inglese",
+"https://livius.org/sources/content/berossus-on-the-creation",
+"Berosso: sangue divino, terra e ragione"
+],
+[
+"Trascrizione, ETCBC",
+"https://github.com/ETCBC/dss",
+"Qumran: una forma d’argilla"
+],
+[
+"Testo latino, Online Critical Pseudepigrapha",
+"https://pseudepigrapha.org/",
+"4 Esdra: la terra consegna il corpo di Adam"
+],
+[
+"Testo greco, Rahlfs",
+"https://github.com/CenterBLC/LXX",
+"Sapienza: immagine della sua eternità"
+],
+[
+"Testo in inglese",
+"https://worldhistory.org/article/225",
+"Enuma Elish: Tiamat divisa in due"
+],
+[
+"Date e discussione",
+"https://en.wikipedia.org/wiki/Enuma_Elis",
+"Enuma Elish: Tiamat divisa in due"
+],
+[
+"Testo in inglese",
+"https://faculty.gvsu.edu/websterm/Atrahasi.htm",
+"Atrahasis: l’essere umano di argilla e sangue divino"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Atrahasis",
+"Atrahasis: l’essere umano di argilla e sangue divino"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+"Enki e Ninhursag: Dilmun e la «signora della costola»"
+],
+[
+"Kramer sulla costola",
+"https://faculty.gvsu.edu/websterm/SumerianMyth.htm",
+"Enki e Ninhursag: Dilmun e la «signora della costola»"
+],
+[
+"Testo in inglese",
+"https://www.worldhistory.org/article/216/the-myth-of-adapa",
+"Adapa: il cibo della vita rifiutato"
+],
+[
+"Date e discussione",
+"https://en.wikipedia.org/wiki/Adapa",
+"Adapa: il cibo della vita rifiutato"
+],
+[
+"Tavoletta XI",
+"https://etana.org/node/566",
+"La pianta della giovinezza e il serpente"
+],
+[
+"L’inno",
+"https://en.wikipedia.org/wiki/Nasadiya_Sukta",
+"L’inno: né essere né non essere"
+],
+[
+"Inno 10,121",
+"https://sacred-texts.com/hin/rigveda/rv10121.htm",
+"L’embrione d’oro, signore di tutto"
+],
+[
+"Inno 1,32",
+"https://sacred-texts.com/hin/rigveda/rv01032.htm",
+"Indra e il drago che tiene le acque"
+],
+[
+"Inno 10,90",
+"https://sacred-texts.com/hin/rigveda/rv10090.htm",
+"Il mondo dal corpo di Purusha"
+],
+[
+"Il testo e le date",
+"https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad",
+"Il primo essere si divide in due"
+],
+[
+"Traduzione di Müller",
+"https://sacred-texts.com/hin/sbe01/sbe01222.htm",
+"Una persona tratta dalle acque e modellata"
+],
+[
+"La Upanishad",
+"https://en.wikipedia.com/wiki/Aitareya_Upanishad",
+"Una persona tratta dalle acque e modellata"
+],
+[
+"Leggi di Manu 1",
+"https://sacred-texts.com/hin/manu/manu01.htm",
+"Manu, l’antenato che dà il nome agli uomini"
+],
+[
+"Testo sanscrito e traduzione di Dutt",
+"https://github.com/dilipreddy9880-svg/sloka-texts",
+"Ahalya, la donna fatta con le parti migliori"
+]
+]
+],
+[
+9,
+[
+[
+"testo ugaritico, Copenhagen Ugaritic Corpus",
+"https://github.com/DT-UCPH/cuc",
+"Ashera, compagna di El?"
+],
+[
+"Na’aman, con la trascrizione dell’edizione di scavo (Aḥituv, Eshel e Meshel 2012, p. 87)",
+"https://professor-moriarty.com/info/files/resources/The_Inscriptions_of_Kuntillet_Ajrud_Thro.pdf",
+"Ashera, compagna di YHWH?"
+],
+[
+"le letture possibili di asherah",
+"https://mdpi.com/2077-1444/10/3/211",
+"Ashera, compagna di YHWH?"
+],
+[
+"papiro Berlin P. 13485",
+"https://elephantine.smb.museum/objects/object.php?o=100281",
+"Anat-Yahu, compagna di YHWH?"
+],
+[
+"Mondriaan 2013, le interpretazioni",
+"https://repository.up.ac.za/bitstream/handle/2263/40058/Mondriaan_Anatyahu_2013.pdf",
+"Anat-Yahu, compagna di YHWH?"
+],
+[
+"2 Enoch 71, traduzione inglese",
+"https://www.marquette.edu/maqom/2Enoch71.pdf",
+"Melchisedek, nipote di Noè"
+],
+[
+"Orlov, su Melchisedek in 2 Enoch",
+"https://www.marquette.edu/maqom/melchizedek.html",
+"Melchisedek, nipote di Noè"
+],
+[
+"iscrizione, Oracc",
+"https://oracc.museum.upenn.edu/ribo/babylon7/Q005473",
+"Nevo, figlio di Bel (Marduk)"
+],
+[
+"cilindro di Antioco, Livius",
+"https://www.livius.org/sources/content/mesopotamian-chronicles-content/antiochus-cylinder?level=2",
+"Nevo, figlio di Bel (Marduk)"
+],
+[
+"George 2007, nota 8",
+"https://www.ub.edu/ipoa/wp-content/uploads/2021/09/20072AuOrGeorge.pdf",
+"Tammuz, sposo di Ishtar"
+],
+[
+"Discesa di Inana, ETCSL 1.4.1",
+"https://etcsl.orinst.ox.ac.uk/section1/tr141.htm",
+"Tammuz, sposo di Ishtar"
+],
+[
+"Dumuzi e Geshtinanna, ETCSL 1.4.1.1",
+"https://etcsl.orinst.ox.ac.uk/section1/tr1411.htm",
+"Tammuz, sposo di Ishtar"
+],
+[
+"testo sumerico",
+"https://etcsl.orinst.ox.ac.uk/section1/c121.htm",
+"Nergal, figlio di Enlil e Ninlil"
+],
+[
+"traduzione inglese",
+"https://etcsl.orinst.ox.ac.uk/section1/tr121.htm",
+"Nergal, figlio di Enlil e Ninlil"
+],
+[
+"Klotz, Il culto tebano di Khonsu bambino",
+"https://www.academia.edu/240040/The_Theban_Cult_of_Chonsu_the_Child_in_the_Ptolemaic_Period",
+"Khonsu, figlio di Amon e di Mut"
+],
+[
+"van Dijk, su Mut",
+"https://www.jacobusvandijk.nl/docs/Mut_Orch_transl.pdf",
+"Mut, sposa di Amon?"
+],
+[
+"testo greco, Dindorf 1867",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001",
+"Ouranos e Ge, figli di Elioun e Berouth"
+]
+]
+],
+[
+10,
+[
+[
+"Testo greco, Dindorf 1867 (First1KGreek)",
+"https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg2018/tlg001",
+"«Respinsero i fatti e idearono allegorie e miti»"
+],
+[
+"Greco e inglese dei frammenti (Harland)",
+"https://www.philipharland.com/Blog/2024/05/phoenician-perspectives-philo-of-byblos-second-century-ce/",
+"«Respinsero i fatti e idearono allegorie e miti»"
+],
+[
+"Evemerismo",
+"https://en.wikipedia.org/wiki/Euhemerism",
+"Dèi mortali e dèi immortali"
+],
+[
+"Hierombalos, le proposte",
+"https://en.wikipedia.org/wiki/Hierombalus",
+"«Le memorie di Hierombalos, sacerdote del dio Ieuo»"
+],
+[
+"Zophasemin",
+"https://ccel.org/ccel/schaff/encyc/encyc10/htm-old/0216=198.htm",
+"Mot, l’uovo e gli osservatori del cielo"
+],
+[
+"Sydyk e i paralleli",
+"https://en.wikipedia.org/wiki/Sydyk",
+"Misor e Sydyk, facile da sciogliere e giusto"
+],
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb",
+"Elioun, l’Altissimo, padre di Cielo e Terra"
+],
+[
+"Testo ugaritico, Copenhagen Ugaritic Corpus",
+"https://github.com/DT-UCPH/cuc",
+"Demarous e i due padri di Baal"
+],
+[
+"Mot",
+"https://en.wikipedia.org/wiki/Mot_(god)",
+"Mouth, la morte, figlio di El"
+]
+]
+],
+[
+11,
+[
+[
+"Testo greco di Omero ed Esiodo",
+"https://github.com/PerseusDL/canonical-greekLit",
+"Due parole: «cento buoi» e «ciò che sale»"
+],
+[
+"Ecatombe",
+"https://en.wikipedia.org/wiki/Hecatomb",
+"Due parole: «cento buoi» e «ciò che sale»"
+],
+[
+"Olocausto, il sacrificio",
+"https://en.wikipedia.org/wiki/Holocaust_(sacrifice)",
+"Due parole: «cento buoi» e «ciò che sale»"
+],
+[
+"Il fumo e gli dèi greci",
+"https://daily.jstor.org/smoke-gets-in-your-eyes-animal-sacrifice-and-the-greek-gods/",
+"L’odore che sale al cielo"
+],
+[
+"Open Scriptures Hebrew Bible",
+"https://github.com/openscriptures/morphhb",
+"Prima del tempio: dove il dio si è mostrato"
+],
+[
+"Stocker e Davis, Hesperia 73, 2004",
+"https://www.ascsa.edu.gr/uploads/media/hesperia/4134892.pdf",
+"Le ossa bruciate trovate a Pilo"
+],
+[
+"Isaakidou e altri, Antiquity 76, 2002",
+"https://www.cambridge.org/core/product/2733226814BCA776288179D9DDEE3E09",
+"Le ossa bruciate trovate a Pilo"
+],
+[
+"Copenhagen Ugaritic Corpus",
+"https://github.com/DT-UCPH/cuc",
+"Bruciato e condiviso: la stessa coppia della Bibbia"
+],
+[
+"Pardee, Ritual and Cult at Ugarit",
+"https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf",
+"Bruciato e condiviso: la stessa coppia della Bibbia"
+],
+[
+"TCL 6, 38, edizione ORACC",
+"https://oracc.museum.upenn.edu/cams/gkab/P363710/html",
+"Uruk: quattro pasti al giorno"
+],
+[
+"Lugalbanda, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr1821.htm",
+"Lugalbanda: sangue nella fossa, fumo per gli dèi"
+],
+[
+"Scurlock, tecniche del sacrificio in Mesopotamia",
+"https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/2006-1/2006-1-02.pdf",
+"Animali bruciati interi: pochi riti, anche sui tetti"
+],
+[
+"Ancient Egyptian Sentences",
+"https://github.com/simondschweitzer/aes",
+"Il naufrago: un’offerta nel fuoco"
+],
+[
+"Offerte nell’antico Egitto",
+"https://en.wikipedia.org/wiki/Ancient_Egyptian_offerings",
+"Ogni giorno, nel tempio"
+],
+[
+"Kyle, il sacrificio egiziano",
+"https://archive.org/download/egyptiansacrific00kyle/egyptiansacrific00kyle.pdf",
+"Ogni giorno, nel tempio"
+],
+[
+"Shatapatha Brahmana 3,1,1, Eggeling",
+"https://sacred-texts.com/hin/sbr/sbe26/sbe2603.htm",
+"Il luogo si sceglie ogni volta"
+],
+[
+"Shatapatha Brahmana 3,8,1, Eggeling",
+"https://sacred-texts.com/hin/sbr/sbe26/sbe2631.htm",
+"Uccidere senza dirlo e senza guardare"
+],
+[
+"Shatapatha Brahmana 3,8,2, Eggeling",
+"https://sacred-texts.com/hin/sbr/sbe26/sbe2632.htm",
+"Uccidere senza dirlo e senza guardare"
+],
+[
+"Shatapatha Brahmana 3,8,3, Eggeling",
+"https://sacred-texts.com/hin/sbr/sbe26/sbe2633.htm",
+"Uccidere senza dirlo e senza guardare"
+],
+[
+"Rigveda 1,162, testo",
+"https://rigveda-online.github.io/1/162.html",
+"Il cavallo del re: ashvamedha"
+],
+[
+"Shatapatha Brahmana 13,5,2, Eggeling",
+"https://sacred-texts.com/hin/sbr/sbe44/sbe44107.htm",
+"Il cavallo del re: ashvamedha"
+],
+[
+"Shatapatha Brahmana 1,2,3, Eggeling",
+"https://sacred-texts.com/hin/sbr/sbe12/sbe1209.htm",
+"Dall’uomo al riso: la vittima che cambia"
+]
+]
+],
+[
+12,
+[
+[
+"Testo ebraico",
+"https://github.com/openscriptures/morphhb",
+"Enoc, nella Genesi"
+],
+[
+"Testo greco, Rahlfs",
+"https://github.com/CenterBLC/LXX",
+"Enoc, nella Genesi"
+],
+[
+"Siracide ebraico",
+"https://github.com/metz-theolab/bensira-xml",
+"Elia"
+],
+[
+"Online Critical Pseudepigrapha",
+"https://pseudepigrapha.org/",
+"Enoc, nei libri di Enoc"
+],
+[
+"2 Enoch in inglese",
+"https://www.marquette.edu/maqom/slavonicenoch.html",
+"Enoc, nel libro slavo"
+],
+[
+"Trascrizioni dei rotoli",
+"https://github.com/ETCBC/dss",
+"Levi"
+],
+[
+"Testo in inglese",
+"https://sacred-texts.com/ane/adapa.htm",
+"Adapa"
+],
+[
+"Studio e testo",
+"https://faculty.gvsu.edu/websterm/Adapa.htm",
+"Adapa"
+],
+[
+"Testo e discussione",
+"https://www.worldhistory.org/article/224/the-myth-of-etana/",
+"Etana"
+],
+[
+"Riassunto ed edizioni",
+"https://satyori.com/ancient-mysteries/articles/enmeduranki-antediluvian-king/",
+"Enmeduranki"
+],
+[
+"Apkallu",
+"https://en.wikipedia.org/wiki/Apkallu",
+"Utuabzu, il settimo sapiente"
+],
+[
+"Estratti dagli studi",
+"https://therealsamizdat.com/tag/utuabzu",
+"Utuabzu, il settimo sapiente"
+],
+[
+"Studio con i testi",
+"https://www.academia.edu/35603967/How_Did_%C5%A0ulgi_and_I%C5%A1bi_Erra_Ascend_to_Heaven",
+"I re Shulgi e Ishbi-Erra"
+],
+[
+"La critica: solo un eufemismo",
+"https://bmcr.brynmawr.edu/2019/2019.07.24/",
+"I re Shulgi e Ishbi-Erra"
+],
+[
+"Testo greco",
+"https://github.com/PerseusDL/canonical-greekLit",
+"Ganimede"
+],
+[
+"Testo sanscrito e traduzioni inglesi",
+"https://github.com/dilipreddy9880-svg/sloka-texts",
+"Arjuna"
+],
+[
+"Testo sanscrito del Rigveda",
+"https://github.com/bhavykhatri/DharmicData",
+"I Ribhu"
+],
+[
+"Inno 1,110 in inglese",
+"https://sacred-texts.com/hin/rigveda/rv01110.htm",
+"I Ribhu"
+],
+[
+"Inno 10,136 in inglese",
+"https://sacred-texts.com/hin/rigveda/rv10136.htm",
+"Il muni dai lunghi capelli"
+],
+[
+"Inno 7,88 in inglese",
+"https://sacred-texts.com/hin/rigveda/rv07088.htm",
+"Vasishtha sulla nave di Varuna"
+],
+[
+"Diluvio sumerico, Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr174.htm",
+"Ziusudra e Utnapishtim"
+],
+[
+"Gilgamesh XI in inglese",
+"https://americanliterature.com/author/anonymous/book/the-epic-of-gilgamesh/tablet-xi-the-flood",
+"Ziusudra e Utnapishtim"
+],
+[
+"Inno 1,116 in inglese",
+"https://sacred-texts.com/hin/rigveda/rv01116.htm",
+"Bhujyu, salvato dal mare"
+],
+[
+"Testo in inglese",
+"https://granneman.com/teaching/washingtonuniversity/hell/readings/ancientneareast/viigilgamesh",
+"Enkidu nel sogno"
+],
+[
+"Testo, Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr141.htm",
+"Dumuzi"
+],
+[
+"Testo in inglese",
+"https://sacred-texts.com/hin/sbe15/sbe15010.htm",
+"Nachiketas"
+]
+]
+],
+[
+13,
+[
+[
+"Stele di Mesha",
+"https://en.wikipedia.org/wiki/Mesha_Stele",
+"Stele di Mesha"
+],
+[
+"Shasu",
+"https://en.wikipedia.org/wiki/Shasu",
+"Gli Shasu di Yhw"
+],
+[
+"Le iscrizioni",
+"https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions",
+"Kuntillet Ajrud: YHWH e la sua asherah"
+],
+[
+"Asherah",
+"https://en.wikipedia.org/wiki/Asherah",
+"Kuntillet Ajrud: YHWH e la sua asherah"
+],
+[
+"Khirbet el-Qom",
+"https://en.wikipedia.org/wiki/Khirbet_el-Qom",
+"Khirbet el-Qom"
+],
+[
+"Traduzione",
+"https://library.biblicalarchaeology.org/?p=116174",
+"Khirbet el-Qom"
+],
+[
+"Ketef Hinnom",
+"https://en.wikipedia.org/wiki/Ketef_Hinnom",
+"Rotolini d’argento di Ketef Hinnom"
+],
+[
+"Tel Arad",
+"https://en.wikipedia.org/wiki/Tel_Arad",
+"Ostraca di Arad: la «casa di YHWH»"
+],
+[
+"Papiri di Elefantina",
+"https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca",
+"Il tempio di Yahu a Elefantina"
+],
+[
+"El",
+"https://en.wikipedia.org/wiki/El_(deity)",
+"Tavolette di Ugarit: El e i suoi settanta figli"
+],
+[
+"Deuteronomio 32,8",
+"https://www.thetorah.com/article/the-sons-of-israel-or-god-deuteronomy-32-8",
+"Tavolette di Ugarit: El e i suoi settanta figli"
+],
+[
+"Elyon",
+"https://en.wikipedia.org/wiki/Elyon",
+"Trattato di Sfire: El ed Elyan"
+],
+[
+"Deir Alla",
+"https://en.wikipedia.org/wiki/Deir_Alla_inscription",
+"Deir Alla: Balaam e gli Shaddayin"
+],
+[
+"Ciclo di Baal",
+"https://en.wikipedia.org/wiki/Baal_Cycle",
+"Il ciclo di Baal"
+],
+[
+"Cavaliere delle nubi",
+"https://intertextual.bible/p/4087",
+"Il ciclo di Baal"
+],
+[
+"Milcom",
+"https://en.wikipedia.org/wiki/Milcom",
+"Cittadella di Amman: Milcom"
+],
+[
+"Sarcofago di Eshmunazar II",
+"https://en.wikipedia.org/wiki/Eshmunazar_II_sarcophagus",
+"Astarte a Sidone"
+],
+[
+"Dagon",
+"https://en.wikipedia.org/wiki/Dagon",
+"Dagan a Ebla, Mari e Ugarit"
+],
+[
+"Moloch",
+"https://en.wikipedia.org/wiki/Moloch",
+"Molek: un dio o un sacrificio?"
+],
+[
+"Prismi di Sargon II",
+"https://en.wikipedia.org/wiki/Sargon_II%27s_Prisms",
+"Gli dèi di Samaria nel prisma di Sargon II"
+],
+[
+"Stele di Merenptah",
+"https://en.wikipedia.org/wiki/Merneptah_Stele",
+"Stele di Merenptah: Israele"
+],
+[
+"Stele di Tel Dan",
+"https://en.wikipedia.org/wiki/Tel_Dan_stele",
+"Stele di Tel Dan: la casa di Davide"
+],
+[
+"Sheshonq I",
+"https://en.wikipedia.org/wiki/Shoshenq_I",
+"Sheshonq I a Karnak"
+],
+[
+"Personaggi biblici nelle fonti",
+"https://en.wikipedia.org/wiki/List_of_biblical_figures_identified_in_extra-biblical_sources",
+"Achab nel monolite di Kurkh"
+],
+[
+"Obelisco nero",
+"https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III",
+"Ieu nell’obelisco nero"
+],
+[
+"Cattività assira",
+"https://en.wikipedia.org/wiki/Assyrian_captivity",
+"Caduta di Samaria"
+],
+[
+"Annali di Sennacherib",
+"https://en.wikipedia.org/wiki/Sennacherib%27s_Annals",
+"Ezechia e l’assedio di Sennacherib"
+],
+[
+"Rilievi di Lachish",
+"https://en.wikipedia.org/wiki/Lachish_reliefs",
+"Ezechia e l’assedio di Sennacherib"
+],
+[
+"Cronaca di Nabucodonosor",
+"https://en.wikipedia.org/wiki/Nebuchadnezzar_Chronicle",
+"Cronaca babilonese: Gerusalemme presa nel 597"
+],
+[
+"Tavolette di Ioiachin",
+"https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets",
+"Le razioni di Ioiachin"
+],
+[
+"Tavolette di Al-Yahudu",
+"https://en.wikipedia.org/wiki/Al-Yahudu_Tablets",
+"Al-Yahudu, la «città di Giuda» a Babilonia"
+],
+[
+"Nabonide",
+"https://en.wikipedia.org/wiki/Nabonidus",
+"Nabonide e Baldassar"
+],
+[
+"Cilindro di Ciro",
+"https://en.wikipedia.org/wiki/Cyrus_Cylinder",
+"Cilindro di Ciro"
+],
+[
+"Tacito, Storie 5,13",
+"https://cojs.org/?p=7785",
+"Carri nelle nubi sopra Gerusalemme"
+],
+[
+"Giuseppe, Guerra 6,5,3",
+"https://strangehistory.net/2011/02/28/josephus-armies-in-the-sky",
+"Carri nelle nubi sopra Gerusalemme"
+],
+[
+"Cieli e colori in Mesopotamia",
+"https://m.fx361.com/news/2020/0228/12193715.html",
+"Il trono di Bel in una tavoletta di Assur"
+],
+[
+"Melammu e testi biblici",
+"https://intertextual.bible/guide/melammu-divine-radiance",
+"Il melammu, lo splendore degli dèi"
+],
+[
+"Chebar",
+"https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/chebar",
+"Il canale Kevar"
+],
+[
+"Cherub",
+"https://en.wikipedia.org/wiki/Cherub",
+"Keruvim: esseri alati e troni"
+],
+[
+"Sarcofago di Ahiram",
+"https://en.wikipedia.org/wiki/Ahiram_sarcophagus",
+"Keruvim: esseri alati e troni"
+],
+[
+"Il guerriero divino nella sua tenda",
+"https://library.biblicalarchaeology.org/article/the-divine-warrior-in-his-tent/",
+"La tenda di Ramses II a Qadesh"
+],
+[
+"J. Berman",
+"https://blogs.timesofisrael.com/at-passover-we-talk-like-an-egyptian/",
+"La tenda di Ramses II a Qadesh"
+],
+[
+"Tabernacolo",
+"https://en.wikipedia.org/wiki/Tabernacle",
+"Tende sacre: Ugarit e Timna"
+],
+[
+"L’arca nel contesto egizio",
+"https://www.biblicalarchaeology.org/daily/ark-of-the-covenant-in-egyptian-context/",
+"Casse sacre egizie"
+],
+[
+"Giuseppe, Antichità 3",
+"https://lexundria.com/j_aj/3.151-3.187/wst",
+"I campanelli del sommo sacerdote"
+],
+[
+"Il campanello",
+"https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Gold_bell_excavations_Jerusalem_24-Jul-2011.aspx",
+"I campanelli del sommo sacerdote"
+],
+[
+"Età patriarcale",
+"https://en.wikipedia.org/wiki/Patriarchal_age",
+"Abramo, Isacco e Giacobbe"
+],
+[
+"Esodo",
+"https://en.wikipedia.org/wiki/The_Exodus",
+"Mosè e l’uscita dall’Egitto"
+],
+[
+"Arca",
+"https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+"L’arca e la tenda di YHWH"
+],
+[
+"Beelzebub",
+"https://en.wikipedia.org/wiki/Beelzebub",
+"Baal-Zebub di Ekron"
+]
+]
+],
+[
+14,
+[
+[
+"Tavoletta XI",
+"https://etana.org/node/566",
+"Gilgamesh, tavoletta XI: il diluvio"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Flood_tablet",
+"Gilgamesh, tavoletta XI: il diluvio"
+],
+[
+"Testo in inglese",
+"https://faculty.gvsu.edu/websterm/Atrahasi.htm",
+"Atrahasis: il diluvio per il rumore"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Atrahasis",
+"Atrahasis: il diluvio per il rumore"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr174.htm",
+"Il diluvio sumerico: Ziusudra"
+],
+[
+"Date",
+"https://www.worldhistory.org/Eridu_Genesis/",
+"Il diluvio sumerico: Ziusudra"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+"La lista dei re sumeri"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Sumerian_King_List",
+"La lista dei re sumeri"
+],
+[
+"Riassunto ed edizioni",
+"https://satyori.com/ancient-mysteries/articles/enmeduranki-antediluvian-king/",
+"Enmeduranki, il re portato davanti agli dèi"
+],
+[
+"Apkallu",
+"https://en.wikipedia.org/wiki/Apkallu",
+"I sette sapienti, gli apkallu"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm",
+"Enmerkar: una sola lingua per tutti"
+],
+[
+"Discussione",
+"https://en.wikipedia.org/wiki/Enmerkar_and_the_Lord_of_Aratta",
+"Enmerkar: una sola lingua per tutti"
+],
+[
+"Etemenanki",
+"https://en.wikipedia.org/wiki/Etemenanki",
+"La torre di Babilonia, Etemenanki"
+],
+[
+"Le misure",
+"https://www.livius.org/articles/place/babylon/etemenanki/",
+"La torre di Babilonia, Etemenanki"
+],
+[
+"Kumarbi",
+"https://en.wikipedia.org/wiki/Kumarbi",
+"El, Enlil e Kumarbi sulla stessa riga"
+],
+[
+"Confronto con Salmo 82",
+"https://intertextual.bible/p/3680",
+"L’assemblea di El nel ciclo di Baal"
+],
+[
+"Confronto con Isaia",
+"https://intertextual.bible/p/3558",
+"Litan, il serpente dalle sette teste"
+],
+[
+"Lotan",
+"https://en.wikipedia.org/wiki/Lotan",
+"Litan, il serpente dalle sette teste"
+],
+[
+"Anunna, progetto Oracc",
+"https://oracc.museum.upenn.edu/amgg/Listofdeities/Anunna/index.html",
+"Gli Anunna, o Anunnaki"
+],
+[
+"La tavoletta, British Museum",
+"https://www.britishmuseum.org/collection/object/W_-47406",
+"Tutti gli dèi sono Marduk"
+],
+[
+"Marduk, progetto Oracc",
+"https://oracc.museum.upenn.edu/amgg/Listofdeities/Marduk/index.html",
+"Tutti gli dèi sono Marduk"
+],
+[
+"Testo in inglese",
+"https://worldhistory.org/article/225",
+"Il carro di tempesta di Marduk"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section1/tr162.htm",
+"Sharur, l’arma che vola e parla"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Lugal-e",
+"Sharur, l’arma che vola e parla"
+],
+[
+"Testo in inglese",
+"https://worldhistory.org/article/224/the-myth-of-etana",
+"Il volo di Etana sull’aquila"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Etana",
+"Il volo di Etana sull’aquila"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section2/tr217.htm",
+"Il sogno di Gudea: la figura alata e il progetto del tempio"
+],
+[
+"Studio su Ezechiele e Gudea",
+"https://janes.scholasticahq.com/article/2411-a-biblical-parallel-to-a-sumerian-temple-hymn-ezekiel-40-48-and-gudea/attachment/6352.pdf",
+"Il sogno di Gudea: la figura alata e il progetto del tempio"
+],
+[
+"Cieli e colori",
+"https://m.fx361.com/news/2020/0228/12193715.html",
+"Bel sul trono di lapislazzuli"
+],
+[
+"Studio su Erra ed Ezechiele",
+"https://artsanddivinityfacultyjournal.wp.st-andrews.ac.uk/files/2023/02/ErraEzek_Laurence-Lamonde-Mer.pdf",
+"Il poema di Erra: Marduk lascia la sua casa"
+],
+[
+"I versi nuovi",
+"https://www.israelhayom.com/2026/12/17/erra-epic-120-lost-lines-discovered/",
+"Il poema di Erra: Marduk lascia la sua casa"
+],
+[
+"Testo, edizione di Oxford",
+"https://etcsl.orinst.ox.ac.uk/section2/tr222.htm",
+"Il lamento per la città di Ur"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Lament_for_Ur",
+"Il lamento per la città di Ur"
+],
+[
+"Il rituale",
+"https://library.biblicalarchaeology.org/sidebar/from-statue-to-god-the-opening-of-the-mouth-ritual/",
+"Il lavaggio della bocca: come una statua diventa un dio"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/M%C3%AEs-p%C3%AE",
+"Il lavaggio della bocca: come una statua diventa un dio"
+],
+[
+"Testo in inglese",
+"https://www.worldhistory.org/article/746/the-legend-of-sargon-of-akkad/",
+"La nascita di Sargon nel canestro"
+],
+[
+"Codice di Hammurabi",
+"https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+"Le leggi di Hammurabi"
+],
+[
+"Studio di D. Wright",
+"https://www.thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi",
+"Le leggi di Hammurabi"
+],
+[
+"Le tavolette, progetto Oracc",
+"https://oracc.museum.upenn.edu/nimrud/livesofobjects/successiontreaties/",
+"Il giuramento di Esarhaddon"
+],
+[
+"Confronto",
+"https://verbumetecclesia.org.za/index.php/VE/article/view/870/1867",
+"Il giuramento di Esarhaddon"
+],
+[
+"Studio sulle lettere",
+"https://www.mdpi.com/2077-1444/16/11/1400",
+"I profeti di Mari"
+],
+[
+"Emar",
+"https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/emar",
+"La festa zukru di Emar"
+],
+[
+"Kirta",
+"https://en.wikipedia.org/wiki/Legend_of_Keret",
+"Kirta e Aqhat: El promette un figlio"
+],
+[
+"Aqhat",
+"https://en.wikipedia.org/wiki/Tale_of_Aqhat",
+"Kirta e Aqhat: El promette un figlio"
+],
+[
+"Testo in inglese",
+"https://www.worldhistory.org/article/226/ludlul-bel-nemeqi/",
+"Ludlul: il giusto che soffre"
+],
+[
+"Racconto e date",
+"https://worldhistory.org/article/215/the-descent-of-inanna",
+"Inanna e Ishtar agli inferi"
+],
+[
+"Tavoletta di Ninive",
+"https://worldhistory.org/image/3130",
+"Inanna e Ishtar agli inferi"
+],
+[
+"Studio con la citazione",
+"https://janes.scholasticahq.com/article/2171.pdf",
+"Una lettera da Tiro: la voce come Adad"
+]
+]
+],
+[
+15,
+[
+[
+"Mitanni",
+"https://en.wikipedia.org/wiki/Mitanni",
+"Gli dèi dell’India in un trattato in cuneiforme"
+],
+[
+"India nella Bibbia",
+"https://en.wikipedia.org/wiki/India_(Bible)",
+"L’India nel libro di Ester"
+],
+[
+"Parole tamil in ebraico",
+"https://en.wikipedia.org/wiki/Tamil_loanwords_in_Biblical_Hebrew",
+"Scimmie, avorio e pavoni per Salomone"
+],
+[
+"Inno 1,164",
+"https://sacred-texts.com/hin/rigveda/rv01164.htm",
+"«Uno solo, i saggi lo chiamano in molti modi»"
+],
+[
+"Il dialogo",
+"https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118360.html",
+"Quanti sono gli dèi?"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad",
+"Quanti sono gli dèi?"
+],
+[
+"Kena Upanishad",
+"https://en.wikipedia.org/wiki/Kena_Upanishad",
+"Gli dèi non riconoscono Brahman"
+],
+[
+"Asura",
+"https://en.wikipedia.org/wiki/Asura",
+"Deva e asura: un nome che cambia valore"
+],
+[
+"La radice",
+"https://en.wikipedia.org/wiki/*Dy%C4%93us",
+"Dyaus, deus, Zeus: ma non El"
+],
+[
+"Dyaus",
+"https://en.wikipedia.org/wiki/Dyaus",
+"Dyaus, deus, Zeus: ma non El"
+],
+[
+"Inno 7,86",
+"https://sacred-texts.com/hin/rigveda/rv07086.htm",
+"Varuna, il dio che vede le colpe"
+],
+[
+"Inno 1,118",
+"https://sacred-texts.com/hin/rigveda/rv01118.htm",
+"Il carro degli Ashvin, più veloce del pensiero"
+],
+[
+"Inno 1,85",
+"https://archive.sacred-texts.com/hin/rigveda/rv01085.htm",
+"I Marut, schiera della tempesta"
+],
+[
+"Capitolo 11",
+"https://sacred-texts.com/hin/sbg/sbg16.htm",
+"La forma di Krishna, come mille soli"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Bhagavad_Gita",
+"La forma di Krishna, come mille soli"
+],
+[
+"Descrizione di Pushpaka",
+"https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga121/yuddhasans121.htm",
+"Pushpaka, il palazzo volante"
+],
+[
+"Vimana",
+"https://en.wikipedia.org/wiki/Vimana",
+"Pushpaka, il palazzo volante"
+],
+[
+"Mahabharata 3,42",
+"https://www.sacred-texts.com/hin/m03/m03042.htm",
+"Arjuna sale al cielo sul carro di Indra"
+],
+[
+"Mahabharata 3,22",
+"https://www.ibiblio.org/sripedia/ebooks/mb/m03/m03022.htm",
+"Saubha, la città volante distrutta dal disco"
+],
+[
+"Il testo",
+"https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-english/d/doc63144.html",
+"Manu e il pesce: il diluvio indiano"
+],
+[
+"Date",
+"https://en.wikipedia.org/wiki/Shatapatha_Brahmana",
+"Manu e il pesce: il diluvio indiano"
+],
+[
+"Versioni successive",
+"https://en.wikipedia.org/wiki/Matsya",
+"Manu e il pesce: il diluvio indiano"
+],
+[
+"Karna",
+"https://en.wikipedia.org/wiki/Karna",
+"Karna nella cesta sul fiume"
+],
+[
+"La storia",
+"https://www.ebsco.com/research-starters/literature-and-writing/urvasi-and-pururavas",
+"Urvashi e Pururavas: dee e mortali"
+],
+[
+"Leggi di Manu 1,83",
+"https://enjoylearningsanskrit.com/scriptures/manu-smriti/chapter-1/verse-83",
+"Le quattro età e la vita sempre più breve"
+],
+[
+"Testo sanscrito e traduzione di Dutt",
+"https://github.com/dilipreddy9880-svg/sloka-texts",
+"Pushpaka: colonne d’oro, scale e clima sempre mite"
+],
+[
+"Mahabharata 3,20",
+"https://sacred-texts.com/hin/m03/m03020.htm",
+"Saubha: la città che sparisce e riappare"
+],
+[
+"Mahabharata 3,22",
+"https://sacred-texts.com/hin/m03/m03022.htm",
+"Saubha: la città che sparisce e riappare"
+],
+[
+"Mahabharata 3,172",
+"https://sacred-texts.com/hin/m03/m03172.htm",
+"Hiranyapura: la città d’oro che vola e si immerge"
+],
+[
+"Mahabharata 8,33",
+"https://sacred-texts.com/hin/m08/m08033.htm",
+"Tripura: tre città che girano in cerchio"
+],
+[
+"Mahabharata 8,34",
+"https://sacred-texts.com/hin/m08/m08034.htm",
+"Tripura: tre città che girano in cerchio"
+],
+[
+"Tripurantaka",
+"https://en.wikipedia.org/wiki/Tripurantaka",
+"Tripura: tre città che girano in cerchio"
+],
+[
+"Mahabharata 2,7",
+"https://sacred-texts.com/hin/m02/m02007.htm",
+"Le sale degli dèi, che si spostano"
+],
+[
+"Mahabharata 2,10",
+"https://sacred-texts.com/hin/m02/m02010.htm",
+"Le sale degli dèi, che si spostano"
+],
+[
+"Inno 4,36",
+"https://sacred-texts.com/hin/rigveda/rv04036.htm",
+"Il carro dei Ribhu: senza cavalli e senza briglie"
+],
+[
+"Mahabharata 3,42",
+"https://sacred-texts.com/hin/m03/m03042.htm",
+"Il carro di Indra guidato da Matali"
+],
+[
+"Mahabharata 1,227",
+"https://sacred-texts.com/hin/m01/m01227.htm",
+"Il carro di Arjuna, dono del fuoco e delle acque"
+],
+[
+"Inno 1,32",
+"https://sacred-texts.com/hin/rigveda/rv01032.htm",
+"Vajra, il fulmine di Indra"
+],
+[
+"Mahabharata 10,14",
+"https://sacred-texts.com/hin/m10/m10014.htm",
+"L’arma di Brahma: si può lanciare, quasi mai richiamare"
+],
+[
+"Mahabharata 10,13",
+"https://sacred-texts.com/hin/m10/m10013.htm",
+"L’arma di Brahma: si può lanciare, quasi mai richiamare"
+],
+[
+"Mahabharata 7,201",
+"https://sacred-texts.com/book/the-mahabharata-book-7-drona-parva/shell/section-cci",
+"L’arma di Narayana: si ferma se deponi le armi"
+],
+[
+"Mahabharata 3,40",
+"https://sacred-texts.com/hin/m03/m03040.htm",
+"L’arma di Rudra: ne escono animali ed esseri di ogni forma"
+],
+[
+"Mahabharata 3,170",
+"https://sacred-texts.com/hin/m03/m03170.htm",
+"Armi di acqua, vento, roccia e buio"
+],
+[
+"Mahabharata 16,1",
+"https://sacred-texts.com/hin/m16/m16001.htm",
+"La mazza di ferro ridotta in polvere"
+],
+[
+"Sulla citazione falsa",
+"https://jasoncolavito.com/the-case-of-the-false-quotes.html",
+"La mazza di ferro ridotta in polvere"
+]
+]
+],
+[
+16,
+[
+[
+"Testo greco di Omero ed Esiodo",
+"https://github.com/PerseusDL/canonical-greekLit",
+"Il mondo diviso in tre, a sorte"
+],
+[
+"Louden su Deuteronomio 32 e Iliade 15",
+"https://scripturalmormonism.blogspot.com/2021/09/bruce-louden-on-deuteronomy-328-9.html",
+"Il mondo diviso in tre, a sorte"
+]
+]
+]
+]
+}
