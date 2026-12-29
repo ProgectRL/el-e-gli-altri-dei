@@ -39,7 +39,8 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Sapienti alati di Nimrud (`bors-nimrud-*.jpg`, `bors-d-nimrud.jpg`) | A. H. Layard, The Monuments of Nineveh, 1849 | pubblico dominio |
 | Monumento 19 di La Venta (`bors-la-venta-*.jpg`, `bors-d-la-venta.jpg`) | Smithsonian, Bureau of American Ethnology, Bulletin 170, 1959 | senza copyright |
 | Affresco di Teotihuacan (`bors-teotihuacan.jpg`, `bors-d-teotihuacan.jpg`) | [Cleveland Museum of Art, 1963.252](https://clevelandart.org/art/1963.252) | CC0 |
-| Göbekli Tepe e Jiroft (`bors-*.svg`) | disegni fatti per questo progetto | |
+| Pilastro 43 di Göbekli Tepe (`bors-gobekli.jpg`, `bors-d-gobekli.jpg`) | foto K. Schmidt e N. Becker, DAI, in Notroff e altri, 2017, ritagliata | [CC BY 4.0 secondo Zenodo](https://zenodo.org/records/581724); il PDF riporta «All rights reserved» |
+| Jiroft (`bors-jiroft.svg`) | disegno fatto per questo progetto | |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
