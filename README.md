@@ -14,7 +14,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 
 | Dati | Fonte | Licenza |
 |---|---|---|
-| Bibbia ebraica (`versetti.json`) | [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb), Westminster Leningrad Codex | CC BY 4.0, testo di pubblico dominio |
+| Bibbia ebraica (`versetti.json`, `genesi.json`) | [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb), Westminster Leningrad Codex | CC BY 4.0, testo di pubblico dominio |
 | Traduzione Riveduta, 1924 | [open-bibles](https://github.com/seven1m/open-bibles) | pubblico dominio |
 | Rotoli (`qumran.json`, `copie.json`) | [ETCBC/dss](https://github.com/ETCBC/dss), trascrizioni di Martin Abegg | CC BY-NC 4.0 |
 | Settanta (in `apocrifi.json`) | [CenterBLC/LXX](https://github.com/CenterBLC/LXX), Rahlfs 1935 | CC BY-NC 4.0 |
