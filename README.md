@@ -27,7 +27,8 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Eusebio, Praeparatio evangelica (in `sancuniatone.json` e `parentele.json`) | [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek), ed. Dindorf 1867, con correzioni | CC BY-SA 4.0 |
 | Appendice F (`famiglia/`), oltre alle fonti qui sopra | Settanta di Swete, [LXX-Swete-1930](https://github.com/eliranwong/LXX-Swete-1930) | testo di pubblico dominio |
 | Stele di Mesha (in `famiglia/`) | [Inscriptions](https://doi.org/10.5281/zenodo.24815985), M. Naaijer | CC BY-NC 4.0 |
-| Giuseppe Flavio e Luciano (in `famiglia/`) | Perseus Digital Library | CC BY-SA 4.0 |
+| Giuseppe Flavio, Luciano, Esiodo e Apollodoro (in `famiglia/`) | Perseus Digital Library | CC BY-SA 4.0 |
+| Testi ittiti di Kumarbi e Ullikummi (in `famiglia/`) | [TLHdig 0.4](https://zenodo.org/records/24373727) | CC BY 4.0 |
 | Nuovo Testamento (in `famiglia/`) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
 | Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
 | Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
