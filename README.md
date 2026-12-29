@@ -21,7 +21,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Pseudepigrafi (in `apocrifi.json`) | [Online Critical Pseudepigrapha](https://pseudepigrapha.org/) | CC BY 4.0 |
 | Siracide ebraico (`siracide.json`) | [bensira-xml](https://github.com/metz-theolab/bensira-xml), Rey e Reymond 2024 | CC BY-SA 4.0 |
 | Luca 1,32 e Atti 28,11 (in `parentele.json`) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
-| Tavolette di Ugarit (in `parentele.json`) | [Copenhagen Ugaritic Corpus](https://github.com/DT-UCPH/cuc) | CC BY-NC 4.0 |
+| Tavolette di Ugarit (in `parentele.json`, `sancuniatone.json` e `index.html`) | [Copenhagen Ugaritic Corpus](https://github.com/DT-UCPH/cuc) | CC BY-NC 4.0 |
 | Testi egiziani (in `creazione.json`) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes), dal Thesaurus Linguae Aegyptiae | CC BY-SA 4.0 |
 | Enuma Elish (in `creazione.json`) | [electronic Babylonian Library](https://www.ebl.lmu.de/corpus/L/1/2) | CC BY-NC-SA 4.0 |
 | Eusebio, Praeparatio evangelica (in `sancuniatone.json` e `parentele.json`) | [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek), ed. Dindorf 1867, con correzioni | CC BY-SA 4.0 |

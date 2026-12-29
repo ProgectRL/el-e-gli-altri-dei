@@ -200,7 +200,7 @@ addEventListener('hashchange',()=>{const i=HV();if(i!==sel)show(i)});
 // dentro l'opera: i rinvii li apre la pagina che la contiene
 if(parent!==window){document.documentElement.classList.add('dentro');
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="'+OPERA+'"]');if(!a||e.ctrlKey||e.metaKey)return;e.preventDefault();parent.postMessage({vai:'#'+(a.getAttribute('href').split('#')[1]||'indice')},'*')});
- addEventListener('message',e=>{if(e.source!==parent||!e.data||typeof e.data.nodo!=='string')return;const i=N.findIndex(n=>n[0]===e.data.nodo);if(i>=0&&i!==sel)pick(i)})}
+ addEventListener('message',e=>{if(e.source!==parent||!e.data||typeof e.data.nodo!=='string')return;const i=N.findIndex(n=>n[0]===e.data.nodo);if(i>=0&&i!==sel){closeHits();try{history.replaceState(null,'','#'+N[i][0])}catch(x){}show(i)}})}
 
 $('body').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.n)pick(+b.dataset.n);else if(b.id==='all')pick(-1);else if(b.id==='bk'){if(steps>0){steps-=1;history.back()}else pick(-1)}};
 $('kinds').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.k;kind=kind===k?-1:k;const s=$('kinds').scrollLeft;kinds();$('kinds').scrollLeft=s;setSpin(false);panel();fly(target())};
