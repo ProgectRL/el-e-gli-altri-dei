@@ -171,7 +171,8 @@ const lim=b=>Math.min(1.45,Math.max(-1.45,b));
 document.addEventListener('visibilitychange',()=>{if(document.hidden)setSpin(false)});
 
 const verse=(p,k)=>`<div class="v" style="--k:var(--k${k})"><b>${esc(p)}</b><div>${esc(V[p]).replace(/\[[^\]]*\]/g,'<i>$&</i>')}</div></div>`;
-const src=s=>s?`<a class="src" href="${OPERA}#${s[2]}">Nell’opera: sezione ${s[0]}, ${esc(s[1]||SEZ[s[0]])}</a>`:'';
+const luogo=s=>(isNaN(s[0])?'appendice ':'sezione ')+s[0];
+const src=s=>s?`<a class="src" href="${OPERA}#${s[2]}">Nell’opera: ${luogo(s)}, ${esc(s[1]||SEZ[s[0]])}</a>`:'';
 const row=(j,from)=>{const l=L[j],o=from<0||l[0]===from?l[1]:l[0];
  return `<div class="l" data-j="${j}" style="--k:var(--k${l[2]})">${from<0?`<button data-n="${l[0]}">${esc(N[l[0]][1])}</button><i>e</i>`:''}<button data-n="${o}">${esc(N[o][1])}</button><p>${esc(l[3])}</p>${l[4].length?`<details><summary>${l[4].length>1?`Leggi i ${l[4].length} passi`:'Leggi il passo'}</summary>${l[4].map(p=>verse(p,l[2])).join('')}${src(l[5])}</details>`:src(l[5])}</div>`};
 function panel(){
@@ -180,7 +181,7 @@ function panel(){
   h=`<div id="nav"><button id="bk">Indietro</button><button id="all">Tutta la mappa</button><a class="hm" href="../index.html">Indice</a></div><p class="gr">${shape(n[2])}${G[n[2]][0]}</p><h2>${esc(n[1])}</h2><p class="lead">${esc(n[3])}</p>`;
   let shown=0;for(const k of ORD){const R=mine.filter(j=>L[j][2]===k&&vis(L[j]));shown+=R.length;if(R.length)h+=`<h3 style="--k:var(--k${k})">${sw(k)}${K[k][0]}<span>${R.length}</span></h3>`+R.map(j=>row(j,sel)).join('')}
   if(!shown)h+=`<p>Nessun legame di tipo «${K[kind][0].toLowerCase()}» per questo concetto. Scegli «Tutti» per vedere gli altri ${mine.length}.</p>`;
-  if(n[4].length)h+=`<h3>Nell’opera</h3><ul class="op">${n[4].map(s=>`<li><a href="${OPERA}#${s[2]}">Sezione ${s[0]}, ${esc(s[1])}</a></li>`).join('')}</ul>`;
+  if(n[4].length)h+=`<h3>Nell’opera</h3><ul class="op">${n[4].map(s=>`<li><a href="${OPERA}#${s[2]}">${luogo(s).replace(/^./,c=>c.toUpperCase())}, ${esc(s[1])}</a></li>`).join('')}</ul>`;
  }else if(kind>=0){const R=L.map((_,j)=>j).filter(j=>vis(L[j]));
   h=`<h2>${K[kind][0]}</h2><p class="lead">${K[kind][2]}</p><h3 style="--k:var(--k${kind})">${sw(kind)}Tutti i legami<span>${R.length}</span></h3>`+R.map(j=>row(j,-1)).join('');
  }else{

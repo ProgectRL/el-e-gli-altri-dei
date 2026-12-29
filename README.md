@@ -41,6 +41,8 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Affresco di Teotihuacan (`bors-teotihuacan.jpg`, `bors-d-teotihuacan.jpg`) | [Cleveland Museum of Art, 1963.252](https://clevelandart.org/art/1963.252) | CC0 |
 | Pilastro 43 di Göbekli Tepe (`bors-gobekli.jpg`, `bors-d-gobekli.jpg`) | foto K. Schmidt e N. Becker, DAI, in Notroff e altri, 2017, ritagliata | [CC BY 4.0 secondo Zenodo](https://zenodo.org/records/581724); il PDF riporta «All rights reserved» |
 | Jiroft (`bors-jiroft.svg`) | disegno fatto per questo progetto | |
+| Ankh, tyet, djed, was e rilievi di Nimrud (`simb-*.jpg`, tranne le tre qui sotto) | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numeri d'inventario sotto ogni foto | pubblico dominio |
+| Papiro di Kha (`simb-kha.jpg`, `simb-d-tyet.jpg`, `simb-d-djed.jpg`) | [Museo Egizio, Torino, S. 8438](https://collezioni.museoegizio.it/it-IT/material/S_8438) | CC0 |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
