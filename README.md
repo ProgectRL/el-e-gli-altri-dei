@@ -30,6 +30,8 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Giuseppe Flavio e Luciano (in `famiglia/`) | Perseus Digital Library | CC BY-SA 4.0 |
 | Nuovo Testamento (in `famiglia/`) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
 | Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
+| Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
+| Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
