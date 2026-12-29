@@ -8,7 +8,7 @@ Le traduzioni letterali, le note e i confronti sono realizzati con l’intellige
 
 ## Com'è fatto
 
-Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. `versione.json` dice il numero e la data dell'ultima versione pubblicata: l'app lo confronta con il proprio. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
+Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`, le schede e la carta dell'appendice F in `famiglia/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. `versione.json` dice il numero e la data dell'ultima versione pubblicata: l'app lo confronta con il proprio. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
 
 ## Fonti e licenze dei dati
 
@@ -25,6 +25,11 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Testi egiziani (in `creazione.json`) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes), dal Thesaurus Linguae Aegyptiae | CC BY-SA 4.0 |
 | Enuma Elish (in `creazione.json`) | [electronic Babylonian Library](https://www.ebl.lmu.de/corpus/L/1/2) | CC BY-NC-SA 4.0 |
 | Eusebio, Praeparatio evangelica (in `sancuniatone.json` e `parentele.json`) | [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek), ed. Dindorf 1867, con correzioni | CC BY-SA 4.0 |
+| Appendice F (`famiglia/`), oltre alle fonti qui sopra | Settanta di Swete, [LXX-Swete-1930](https://github.com/eliranwong/LXX-Swete-1930) | testo di pubblico dominio |
+| Stele di Mesha (in `famiglia/`) | [Inscriptions](https://doi.org/10.5281/zenodo.24815985), M. Naaijer | CC BY-NC 4.0 |
+| Giuseppe Flavio e Luciano (in `famiglia/`) | Perseus Digital Library | CC BY-SA 4.0 |
+| Nuovo Testamento (in `famiglia/`) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
+| Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
