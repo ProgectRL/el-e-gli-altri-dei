@@ -213,9 +213,9 @@ section:nth-of-type(n).alt{background:var(--soft)}
 @media(max-width:560px){.gl>div{grid-template-columns:minmax(0,1fr) auto}.gl>div>span{grid-column:1/-1;grid-row:2}#top{gap:8px;padding-inline:10px}#top span{font-size:15px}}
 #cop .fi{font-size:16px;font-weight:700;margin-top:16px}#cop .av{font-size:15px;margin-top:4px;color:#dfe3ff}
 #cop .co{display:block;color:#fff;text-decoration:none;border:2px solid #fff;padding:12px 16px;margin-top:22px;max-width:560px}.co b{display:block;font:700 21px/1.25 "Frank Ruhl Libre",serif}.co span{font-size:15px;color:#dfe3ff}.co:hover b{text-decoration:underline}
-#ins{margin-top:30px;max-width:62ch}#ins summary{cursor:pointer;font-weight:700;font-size:18px;min-height:44px;display:flex;align-items:center}#ins summary::before{content:"+";font-size:24px;width:28px}#ins[open] summary::before{content:"\2212"}#ins summary::-webkit-details-marker{display:none}#ins p{font-size:16px;margin:10px 0}
+#ins{margin-top:14px;max-width:62ch}#inp p,#cop #ing{font-size:16px;margin:10px 0}#ins[hidden],#inp[hidden],#ing[hidden]{display:none}
 #cop .ve{font-size:16px;margin-top:14px}#inb,#veb{font:700 17px Assistant,sans-serif;background:#fff;color:#14172a;border:0;min-height:48px;padding:0 20px;cursor:pointer;margin:6px 0}
-@media(display-mode:standalone){#ins{display:none}}
+@media(display-mode:standalone){#ins,#cop #ing{display:none}}
 footer .fi2{padding-left:0;margin:22px 0 0}footer .fi2::before{content:none}
 .gc{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:16px 0 18px}.gp{margin:24px 0 0}.gc button:disabled{opacity:.4;cursor:default}
 .og{font-size:15px;margin:6px 0 6px;overflow-wrap:anywhere}</style></head><body>
@@ -224,17 +224,18 @@ footer .fi2{padding-left:0;margin:22px 0 0}footer .fi2::before{content:none}
 <p class="st">El, Elohim, Elyon e YHWH nei testi antichi</p>
 <p class="fi">Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6</p>
 <p class="av">Le traduzioni letterali, le note e i confronti sono realizzati con l’intelligenza artificiale, non da uno studioso.</p>
-<p class="ve"><b>Versione 32, 29 dicembre 2026, ore 16:11.</b> <span id="ves" role="status"></span></p>
+<p class="ve"><b>Versione 33, 29 dicembre 2026, ore 16:20.</b> <span id="ves" role="status"></span></p>
 <button id="veb" hidden>Aggiorna adesso</button>
+<div id="ins" hidden><button id="inb" aria-expanded="false" aria-controls="inp">Installa l’app</button>
+<div id="inp" hidden><p data-d="iphone"><b>Su iPhone e iPad</b> l’installazione si fa a mano. Tocca Condividi (il quadrato con la freccia in su; se non lo vedi, è dietro i tre puntini), poi «Aggiungi alla schermata Home» e «Aggiungi». Se non trovi la voce, scorri l’elenco o tocca «Altro».</p>
+<p data-d="android"><b>Su Android</b> apri il menu del browser, di solito i tre puntini, e tocca «Installa app» o «Aggiungi a schermata Home». Se la voce non c’è, apri questa pagina con Chrome.</p>
+<p data-d="mac"><b>In Safari su Mac</b> apri il menu File e scegli «Aggiungi al Dock».</p>
+<p data-d="pc"><b>Su PC e Mac</b> apri questa pagina con Chrome o Edge e premi il simbolo di installazione nella barra dell’indirizzo.</p>
+<p>Se l’icona dell’app c’è già, l’hai già installata: aprila da lì. Dopo la prima apertura completa funziona anche senza rete.</p></div></div>
+<p id="ing" hidden>L’app è già installata su questo dispositivo: puoi aprirla dalla sua icona.</p>
 <div id="ap"><a href="#metodo"><b>Da dove cominciare</b><span>Che cosa è scritto nei testi, che cosa è ipotesi, che cosa non sappiamo</span></a>
 <form id="cf" role="search"><label for="cq">Cerca in tutta l’opera</label><div><input id="cq" type="search" autocomplete="off" placeholder="per esempio: Ashera"><button>Cerca</button></div></form></div>
 <nav id="vw" aria-label="Indice"><div class="g1"><h2>Parte prima. Il filo dell’argomento</h2><a href="#dove-compaiono"><b>1</b><span>Dove compaiono i nomi<small>La mappa della Bibbia, di Qumran e degli apocrifi, passo per passo</small></span></a><a href="#individui"><b>2</b><span>Uno o più individui?<small>Le figure che i testi distinguono, con argomenti e obiezioni</small></span></a><a href="#corpo-e-poteri"><b>3</b><span>Corpo, carattere e poteri<small>Come la Bibbia descrive ogni personaggio</small></span></a><a href="#quando"><b>4</b><span>Quando compaiono<small>Epoca raccontata ed epoca di scrittura</small></span></a><a href="#parole"><b>5</b><span>Parole difficili da tradurre<small>Ruach, kavod, nefesh e le altre, in tre Bibbie italiane</small></span></a><a href="#oggetti"><b>6</b><span>Nube, ruote, carri e tenda<small>Gli oggetti che si muovono, con i disegni di Ezechiele, della tenda e dell’arca</small></span></a></div><div class="g2"><h2>Parte seconda. Le figure</h2><a href="#figure"><b>7</b><span>Le figure, una per una<small>El, Elyon, YHWH, Ashera e gli altri: per ognuno passi, tratti, epoche e parentele insieme</small></span></a></div><div class="g3"><h2>Parte terza. Temi a confronto</h2><div><div><h3>Tema per tema</h3><a href="#creazione"><b>8</b><span>La creazione dell’uomo<small>Lacrime, argilla, sangue e respiro: Egitto, Babilonia, India e Genesi a confronto</small></span></a><a href="#parentele"><b>9</b><span>Parentele degli elohim<small>Padri, figli, fratelli e spose, con il grado e quanto è sicuro ogni legame</small></span></a><a href="#sancuniatone"><b>10</b><span>Sancuniatone e la storia fenicia<small>Elioun, El e gli Eloeim, e i fatti coperti dai miti secondo Filone di Biblo</small></span></a><a href="#sacrifici"><b>11</b><span>Sacrifici: olocausto ed ecatombe<small>Che cosa chiedevano gli dèi, dove e come</small></span></a><a href="#presi"><b>12</b><span>Presi dagli dèi<small>Chi è portato in cielo o altrove, da chi, come, e se torna</small></span></a></div><div><h3>Popolo per popolo</h3><a href="#altre-fonti"><b>13</b><span>Conferme e contrasti in altre fonti<small>Iscrizioni, reperti e autori antichi</small></span></a><a href="#tavolette"><b>14</b><span>Tavolette cuneiformi<small>Diluvio, assemblea degli dèi, carri, templi e leggi</small></span></a><a href="#india"><b>15</b><span>India: dèi, carri celesti e armi<small>Guida ai testi, confronti, palazzi volanti e armi</small></span></a><a href="#omero"><b>16</b><span>Gli dèi di Omero<small>Iliade e Odissea accanto all’Antico Testamento</small></span></a><a href="#come-sono"><b>17</b><span>Come sono gli dèi, popolo per popolo<small>Corpo, cibo, sonno, morte, figli: le stesse domande a tredici popoli, dalla Bibbia al Giappone</small></span></a></div></div></div><div class="g4"><h2>Appendici</h2><a href="#glossario"><b>A</b><span>Glossario<small>Le parole lasciate in originale o spiegate tra parentesi, con il senso concreto</small></span></a><a href="#fonti"><b>B</b><span>Note generali e fonti<small>Come sono fatti i conteggi e le traduzioni, da dove vengono i testi</small></span></a><a href="#costellazione"><b>C</b><span>Costellazione dei concetti<small>I concetti dell’opera come stelle, con i legami da toccare e leggere</small></span></a><a href="#letto-dopo"><b>D</b><span>Come l’hanno letto dopo<small>I plurali di Elohim, il «facciamo» e Metatron nei testi rabbinici, tardi e a parte</small></span></a><a href="#genesi"><b>E</b><span>La Genesi, parola per parola<small>Il primo libro intero, tradotto alla lettera con l’ebraico accanto</small></span></a><a href="#famiglia-e-territori"><b>F</b><span>Famiglia e territori degli elohim<small>La carta delle terre e una scheda per ogni dio, fonte per fonte, con i brani da leggere</small></span></a></div></nav>
-<details id="ins"><summary>Installa l’app su telefono o computer</summary>
-<button id="inb" hidden>Installa adesso</button>
-<p><b>Android.</b> In Chrome apri il menu con i tre puntini e tocca «Aggiungi a schermata Home» o «Installa app».</p>
-<p><b>iPhone e iPad.</b> In Safari tocca Condividi, poi «Aggiungi alla schermata Home».</p>
-<p><b>PC e Mac.</b> In Chrome o Edge usa il simbolo di installazione nella barra dell’indirizzo. In Safari su Mac: File, «Aggiungi al Dock».</p>
-<p>Dopo la prima apertura completa l’app funziona anche senza rete.</p></details>
 </div></header>
 <div id="top" hidden><a href="#indice" id="hm">Indice</a><span id="tt0"></span><a href="#cerca" id="lc" aria-label="Cerca in tutta l’opera"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg></a><button id="cap">Capitoli</button></div>
 <header id="hs" hidden><div class="in">
@@ -981,7 +982,7 @@ footer .fi2{padding-left:0;margin:22px 0 0}footer .fi2::before{content:none}
 <section class="v21" hidden><div class="in"><p id="sn" role="status"></p><div id="sr"></div></div></section>
 <nav id="pn" aria-label="Sezione precedente e successiva" hidden></nav>
 <footer><div class="in">
-<p class="fb"><a href="#fonti">Note generali e fonti</a><a href="#metodo">Metodo</a><a href="#glossario">Glossario</a><a href="#cerca">Cerca</a></p><p class="fi2"><b>Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6.</b><br>Le traduzioni letterali, le note e i confronti sono realizzati con l’intelligenza artificiale, non da uno studioso.<br>Versione 32, 29 dicembre 2026, ore 16:11.</p></div></footer>
+<p class="fb"><a href="#fonti">Note generali e fonti</a><a href="#metodo">Metodo</a><a href="#glossario">Glossario</a><a href="#cerca">Cerca</a></p><p class="fi2"><b>Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6.</b><br>Le traduzioni letterali, le note e i confronti sono realizzati con l’intelligenza artificiale, non da uno studioso.<br>Versione 33, 29 dicembre 2026, ore 16:20.</p></div></footer>
 <div id="bar" hidden><span id="bt"></span><button id="go">Vedi i versetti</button><button id="clr">Azzera</button></div>
 <script>{
 const BK0=[["Genesi",50],["Esodo",40],["Levitico",27],["Numeri",36],["Deuteronomio",34],["Giosuè",24],["Giudici",21],["Rut",4],["1 Samuele",31],["2 Samuele",24],["1 Re",22],["2 Re",25],["1 Cronache",29],["2 Cronache",36],["Esdra",10],["Neemia",13],["Ester",10],["Giobbe",42],["Salmi",150],["Proverbi",31],["Qoelet",12],["Cantico",8],["Isaia",66],["Geremia",52],["Lamentazioni",5],["Ezechiele",48],["Daniele",12],["Osea",14],["Gioele",4],["Amos",9],["Abdia",1],["Giona",4],["Michea",7],["Naum",3],["Abacuc",3],["Sofonia",3],["Aggeo",2],["Zaccaria",14],["Malachia",3]],NM=[[["Betel",72,"casa di El","Gn 12,8"],["Izreel",36,"El semina","Gs 15,56"],["Penuel",9,"volto di El","Gn 32,31"],["Elale",5,"El è salito","Nm 32,3"],["Kabtseel",3,"El raduna","Gs 15,21"],["Eltolad",2,"forse «El genera»","Gs 15,30"],["Iftach-El",2,"El apre","Gs 19,14"],["Nachaliel",2,"torrente di El","Nm 21,19"],["Iokteel",2,"senso incerto","Gs 15,38"],["Iabneel",2,"El costruisce","Gs 15,11"],["Migdal-El",1,"torre di El","Gs 19,38"],["Irpeel",1,"El guarisce","Gs 18,27"],["Ieruel",1,"fondato da El","2Cr 20,16"],["Neiel",1,"senso incerto","Gs 19,27"]],[["Israele",2514,"El lotta, o lotta con El","Gn 32,29"],["Samuele",140,"il suo nome è El","Nm 34,20"],["Daniele",81,"El è mio giudice","1Cr 3,1"],["Eleazaro",72,"El ha aiutato","Es 6,23"],["Elia",71,"il mio El è YHWH","1Re 17,1"],["Eliseo",58,"El è soccorso","1Re 19,16"],["Ismaele",48,"El ascolta","Gn 16,11"],["Elkana",21,"El ha acquistato","Es 6,24"],["Gioele",19,"YHWH è El","1Sam 8,2"],["Asael",18,"El ha fatto","2Sam 2,18"],["Elifaz",15,"senso incerto","Gn 36,4"],["Eliezer",14,"il mio El è aiuto","Gn 15,2"],["Michele",13,"chi è come El?","Nm 13,13"],["Eliakim",12,"El farà sorgere","2Re 18,18"],["Betsaleel",9,"all’ombra di El","Es 31,2"],["Uriel",4,"El è mia luce","1Cr 6,9"],["Ezechiele",3,"El rafforza","1Cr 24,16"],["Gabriele",2,"uomo forte di El","Dn 8,16"],["Immanuel",2,"con noi è El","Is 7,14"],["Elisheva (Elisabetta)",1,"il mio El è giuramento","Es 6,23"]]];
@@ -1366,14 +1367,24 @@ $('cf').onsubmit=e=>{e.preventDefault();const q=$('cq').value;$('sq').value=q;mu
 const start=s=>{const p=s&&s.v!=null?0:strada(location.hash);if(p){view=p.v;load('bibbia',Z);vai(location.hash)}else{show(s&&s.v!=null?(s.v===10?9:s.v):0);load(s&&s.id||'bibbia',s&&s.F||Z)}};
 start();
 // installazione e uso senza rete
-let inv=null;
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();inv=e;$('inb').hidden=false;$('ins').open=true});
-$('inb').onclick=async()=>{if(!inv)return;const p=inv;inv=null;$('inb').hidden=true;p.prompt();await p.userChoice};
-addEventListener('appinstalled',()=>{$('ins').hidden=true});
-if(navigator.standalone)$('ins').hidden=true;
+// Chrome ed Edge dicono con getInstalledRelatedApps se l'app e' gia' installata (vale piu' di tutto) e con beforeinstallprompt
+// che si puo' installare con un tocco. Gli altri browser non dicono niente: li' il tasto mostra i passaggi.
+let inv=null;const UA=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1);
+const APP=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches;
+const DIS=IOS?'iphone':/Android/.test(UA)?'android':/Macintosh/.test(UA)&&!/Chrome|Firefox/.test(UA)?'mac':'pc';
+document.querySelectorAll('#inp [data-d]').forEach(x=>{x.hidden=x.dataset.d!==DIS});
+async function c_e(){try{return(await navigator.getInstalledRelatedApps?.()||[]).length>0}catch(e){return false}}
+function gia(){inv=null;$('ins').hidden=true;$('ing').hidden=APP}
+addEventListener('beforeinstallprompt',async e=>{e.preventDefault();if(APP)return;if(await c_e())return gia();inv=e;$('ing').hidden=$('inp').hidden=true;$('ins').hidden=false});
+$('inb').onclick=async()=>{if(inv){const p=inv;inv=null;p.prompt();await p.userChoice;return}
+ const a=$('inp').hidden;$('inp').hidden=!a;$('inb').setAttribute('aria-expanded',a)};
+addEventListener('appinstalled',gia);
+(async()=>{if(APP)return;if(await c_e())return gia();
+ if(!IOS&&'onbeforeinstallprompt' in window)await new Promise(f=>setTimeout(f,4000));
+ if(!inv&&$('ing').hidden)$('ins').hidden=false})();
 try{navigator.serviceWorker?.register('sw.js').catch(()=>{})}catch(e){}
 // versione: quella scritta in pagina e' quella caricata, versione.json (mai conservato) e' quella in rete
-const VN=32;let vag=false;
+const VN=33;let vag=false;
 async function vedi(){if(vag)return;try{const o=await(await fetch('versione.json?t='+Date.now(),{cache:'no-store'})).json();if(vag)return;
  const nuova=o.n>VN;$('ves').textContent=nuova?'È uscita la versione '+o.n+'.':'È l’ultima pubblicata.';$('veb').hidden=!nuova;$('veb').dataset.n=o.n}
  catch(e){$('ves').textContent='Senza rete non si può controllare se ce n’è una più nuova.';$('veb').hidden=true}}

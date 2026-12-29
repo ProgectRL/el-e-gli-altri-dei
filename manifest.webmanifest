@@ -1,5 +1,5 @@
 {
- "id": "./",
+ "id": "/el-e-gli-altri-dei/",
  "name": "El e gli altri dèi",
  "short_name": "El e gli altri",
  "description": "El, Elohim, Elyon e YHWH nella Bibbia, a Qumran e negli apocrifi, accanto a testi egiziani, tavolette cuneiformi, testi indiani, Omero e la storia fenicia di Sancuniatone.",
@@ -38,6 +38,13 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://progectrl.github.io/el-e-gli-altri-dei/manifest.webmanifest",
+   "id": "https://progectrl.github.io/el-e-gli-altri-dei/"
   }
  ],
  "shortcuts": [
