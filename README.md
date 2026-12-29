@@ -33,6 +33,9 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
 | Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
 | Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
+| Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Autori latini cristiani (in `index.html`, appendice H) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
+| Nuovo Testamento (in `index.html`, appendice H) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
