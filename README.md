@@ -36,6 +36,10 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
 | Autori latini cristiani (in `index.html`, appendice H) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
 | Nuovo Testamento (in `index.html`, appendice H) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
+| Sapienti alati di Nimrud (`bors-nimrud-*.jpg`, `bors-d-nimrud.jpg`) | A. H. Layard, The Monuments of Nineveh, 1849 | pubblico dominio |
+| Monumento 19 di La Venta (`bors-la-venta-*.jpg`, `bors-d-la-venta.jpg`) | Smithsonian, Bureau of American Ethnology, Bulletin 170, 1959 | senza copyright |
+| Affresco di Teotihuacan (`bors-teotihuacan.jpg`, `bors-d-teotihuacan.jpg`) | [Cleveland Museum of Art, 1963.252](https://clevelandart.org/art/1963.252) | CC0 |
+| Göbekli Tepe e Jiroft (`bors-*.svg`) | disegni fatti per questo progetto | |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 
