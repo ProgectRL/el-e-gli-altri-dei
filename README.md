@@ -34,6 +34,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
 | Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
 | Testi greci e latini (in `index.html`, appendici J, K, L, N e O) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Racconti del diluvio (in `index.html`, appendice P), brevi citazioni in traslitterazione | sumerico: ETCSL, Oxford; Atrahasis: SEAL, Gerusalemme; Beroso: C. Müller, FHG II (DFHG); sanscrito: GRETIL; greco e latino: Perseus. Di Gilgamesh XI, della tavoletta dell'arca e di Ugarit c'è solo la traduzione | diritti degli autori |
 | Avesta e iscrizioni in persiano antico (in `index.html`, appendice N), brevi citazioni in traslitterazione | [avesta.org](https://www.avesta.org/), J. H. Peterson, dal testo di K. F. Geldner; R. G. Kent, Old Persian, 1953 | diritti degli autori |
 | Testi di Ebla (in `index.html`, appendice M), brevi citazioni in traslitterazione | A. Archi, 2005, 2015 e 2019; W. Sallaberger, 2018; il collegamento è in ogni scheda | diritti degli autori |
 | Testi egizi (in `index.html`, appendici J, K e O) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
