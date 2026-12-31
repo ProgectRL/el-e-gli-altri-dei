@@ -34,6 +34,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
 | Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
 | Testi greci e latini (in `index.html`, appendici J, K e L) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Testi di Ebla (in `index.html`, appendice M), brevi citazioni in traslitterazione | A. Archi, 2005, 2015 e 2019; W. Sallaberger, 2018; il collegamento è in ogni scheda | diritti degli autori |
 | Testi egizi (in `index.html`, appendici J e K) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
 | Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
 | Autori latini cristiani (in `index.html`, appendice H) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
