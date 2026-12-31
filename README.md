@@ -33,6 +33,8 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
 | Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
 | Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
+| Testi greci e latini (in `index.html`, appendici J e K) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Testi egizi (in `index.html`, appendici J e K) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
 | Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
 | Autori latini cristiani (in `index.html`, appendice H) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
 | Nuovo Testamento (in `index.html`, appendice H) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
@@ -41,7 +43,10 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Affresco di Teotihuacan (`bors-teotihuacan.jpg`, `bors-d-teotihuacan.jpg`) | [Cleveland Museum of Art, 1963.252](https://clevelandart.org/art/1963.252) | CC0 |
 | Pilastro 43 di Göbekli Tepe (`bors-gobekli.jpg`, `bors-d-gobekli.jpg`) | foto K. Schmidt e N. Becker, DAI, in Notroff e altri, 2017, ritagliata | [CC BY 4.0 secondo Zenodo](https://zenodo.org/records/581724); il PDF riporta «All rights reserved» |
 | Jiroft (`bors-jiroft.svg`) | disegno fatto per questo progetto | |
-| Ankh, tyet, djed, was e rilievi di Nimrud (`simb-*.jpg`, tranne le tre qui sotto) | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numeri d'inventario sotto ogni foto | pubblico dominio |
+| Ankh, tyet, djed, was e rilievi di Nimrud (`simb-*.jpg`, tranne quelle qui sotto) e armi degli dèi (`armi-*.jpg`) | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numeri d'inventario sotto ogni foto | pubblico dominio |
+| «Regina della notte» (`simb-asta-regina.jpg`) | BabelStone, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_Queen_of_the_Night.jpg) | CC0 |
+| Stele di Hammurabi (`simb-asta-hammurabi.jpg`), ritagliata | Mbzt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG) | CC BY 3.0 |
+| Tavoletta di Shamash (`simb-asta-shamash.jpg`) | Prioryman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tablet_of_Shamash_relief.jpg) | CC BY-SA 4.0 |
 | Papiro di Kha (`simb-kha.jpg`, `simb-d-tyet.jpg`, `simb-d-djed.jpg`) | [Museo Egizio, Torino, S. 8438](https://collezioni.museoegizio.it/it-IT/material/S_8438) | CC0 |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
