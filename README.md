@@ -47,6 +47,10 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | «Regina della notte» (`simb-asta-regina.jpg`) | BabelStone, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_Queen_of_the_Night.jpg) | CC0 |
 | Stele di Hammurabi (`simb-asta-hammurabi.jpg`), ritagliata | Mbzt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG) | CC BY 3.0 |
 | Tavoletta di Shamash (`simb-asta-shamash.jpg`) | Prioryman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tablet_of_Shamash_relief.jpg) | CC BY-SA 4.0 |
+| Moneta di Saturno (`armi-saturno.jpg`) | E. Babelon, Monnaies de la République romaine, II, 1886 | pubblico dominio |
+| Sigillo di Marduk (`armi-marduk-sigillo.jpg`) | F. H. Weissbach, Babylonische Miscellen, 1903 | pubblico dominio |
+| Kudurru BM 90841 (`armi-kudurru.jpg`) | L. W. King, Babylonian Boundary-Stones, 1912 | pubblico dominio |
+| Martello di Thor (`armi-thor.jpg`) | O. Montelius, The Civilisation of Sweden in Heathen Times, 1888 | pubblico dominio |
 | Papiro di Kha (`simb-kha.jpg`, `simb-d-tyet.jpg`, `simb-d-djed.jpg`) | [Museo Egizio, Torino, S. 8438](https://collezioni.museoegizio.it/it-IT/material/S_8438) | CC0 |
 | Geroglifici, parte di Noto Sans Egyptian Hieroglyphs (in `index.html`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
 | Caratteri Assistant e Frank Ruhl Libre (`font/`) | Google Fonts, tramite Fontsource | SIL Open Font License 1.1 |
