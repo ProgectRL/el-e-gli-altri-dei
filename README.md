@@ -33,10 +33,10 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
 | Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
 | Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
-| Testi greci e latini (in `index.html`, appendici J, K, L e N) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Testi greci e latini (in `index.html`, appendici J, K, L, N e O) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
 | Avesta e iscrizioni in persiano antico (in `index.html`, appendice N), brevi citazioni in traslitterazione | [avesta.org](https://www.avesta.org/), J. H. Peterson, dal testo di K. F. Geldner; R. G. Kent, Old Persian, 1953 | diritti degli autori |
 | Testi di Ebla (in `index.html`, appendice M), brevi citazioni in traslitterazione | A. Archi, 2005, 2015 e 2019; W. Sallaberger, 2018; il collegamento è in ogni scheda | diritti degli autori |
-| Testi egizi (in `index.html`, appendici J e K) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
+| Testi egizi (in `index.html`, appendici J, K e O) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
 | Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
 | Autori latini cristiani (in `index.html`, appendice H) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
 | Nuovo Testamento (in `index.html`, appendice H) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
@@ -46,6 +46,7 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Pilastro 43 di Göbekli Tepe (`bors-gobekli.jpg`, `bors-d-gobekli.jpg`) | foto K. Schmidt e N. Becker, DAI, in Notroff e altri, 2017, ritagliata | [CC BY 4.0 secondo Zenodo](https://zenodo.org/records/581724); il PDF riporta «All rights reserved» |
 | Jiroft (`bors-jiroft.svg`) | disegno fatto per questo progetto | |
 | Ankh, tyet, djed, was e rilievi di Nimrud (`simb-*.jpg`, tranne quelle qui sotto) e armi degli dèi (`armi-*.jpg`) | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numeri d'inventario sotto ogni foto | pubblico dominio |
+| Dèi dell'Egitto (`egitto-*.jpg`), ritagliate | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numero dell'opera sotto ogni foto | pubblico dominio |
 | Dèi della Persia (`persia-*.jpg`) | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numero dell'opera sotto ogni foto | pubblico dominio |
 | Dèi dei Greci (`greci-*.jpg`), ritagliate | [The Metropolitan Museum of Art](https://www.metmuseum.org/), New York, Open Access; numero dell'opera sotto ogni foto | pubblico dominio |
 | «Regina della notte» (`simb-asta-regina.jpg`) | BabelStone, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_Queen_of_the_Night.jpg) | CC0 |
