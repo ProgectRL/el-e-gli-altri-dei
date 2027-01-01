@@ -2,13 +2,13 @@
 
 El, Elohim, Elyon e YHWH nei testi antichi: Bibbia ebraica, Qumran, apocrifi, iscrizioni, testi egiziani, tavolette cuneiformi, testi indiani, Omero e la storia fenicia di Sancuniatone.
 
-**Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6.**
+**Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6 e Fable 5.2.**
 
 Le traduzioni letterali, le note e i confronti sono realizzati con l’intelligenza artificiale, non da uno studioso.
 
 ## Com'è fatto
 
-Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`, le schede e la carta dell'appendice F in `famiglia/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. `versione.json` dice il numero e la data dell'ultima versione pubblicata: l'app lo confronta con il proprio. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
+Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servono installazioni né compilazione. La costellazione dei concetti è in `costellazione/`, le schede e la carta di famiglia e territori (sezione 9) in `famiglia/`. `sw.js` conserva i file per l'uso senza rete: la sua versione cambia a ogni generazione del sito. `versione.json` dice il numero e la data dell'ultima versione pubblicata: l'app lo confronta con il proprio. Si installa come app da Chrome, Edge e Safari. Per provarla in locale: `python3 -m http.server`, poi `http://localhost:8000`.
 
 ## Fonti e licenze dei dati
 
@@ -25,23 +25,23 @@ Una pagina statica, `index.html`, con i dati in file `.json` accanto. Non servon
 | Testi egiziani (in `creazione.json`) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes), dal Thesaurus Linguae Aegyptiae | CC BY-SA 4.0 |
 | Enuma Elish (in `creazione.json`) | [electronic Babylonian Library](https://www.ebl.lmu.de/corpus/L/1/2) | CC BY-NC-SA 4.0 |
 | Eusebio, Praeparatio evangelica (in `sancuniatone.json` e `parentele.json`) | [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek), ed. Dindorf 1867, con correzioni | CC BY-SA 4.0 |
-| Appendice F (`famiglia/`), oltre alle fonti qui sopra | Settanta di Swete, [LXX-Swete-1930](https://github.com/eliranwong/LXX-Swete-1930) | testo di pubblico dominio |
+| Famiglia e territori, sezione 9 (`famiglia/`), oltre alle fonti qui sopra | Settanta di Swete, [LXX-Swete-1930](https://github.com/eliranwong/LXX-Swete-1930) | testo di pubblico dominio |
 | Stele di Mesha (in `famiglia/`) | [Inscriptions](https://doi.org/10.5281/zenodo.24815985), M. Naaijer | CC BY-NC 4.0 |
 | Giuseppe Flavio, Luciano, Esiodo e Apollodoro (in `famiglia/`) | Perseus Digital Library | CC BY-SA 4.0 |
 | Testi ittiti di Kumarbi e Ullikummi (in `famiglia/`) | [TLHdig 0.4](https://zenodo.org/records/24373727) | CC BY 4.0 |
 | Nuovo Testamento (in `famiglia/`) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
 | Coste e fiumi della carta (in `famiglia/`) | Natural Earth | pubblico dominio |
-| Livio, Plutarco e Dionigi (in `index.html`, appendice G) | Perseus Digital Library | CC BY-SA 4.0 |
-| Tavole di Gubbio e tavola di Agnone (in `index.html`, appendice G) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
-| Testi greci e latini (in `index.html`, appendici J, K, L, N, O e Q) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
-| Dèi della Mesopotamia (in `index.html`, appendice Q), brevi citazioni in traslitterazione | sumerico: ETCSL, Oxford (CC BY-NC-SA 3.0); assiro: ORACC, State Archives of Assyria Online (CC BY-SA 3.0) e Ludlul (ORACC); Hammurabi: CDLI; Atrahasis: SEAL, Gerusalemme (CC BY-NC-ND). Dei testi letti nella Electronic Babylonian Library c'è solo la traduzione | come indicato |
-| Racconti del diluvio (in `index.html`, appendice P), brevi citazioni in traslitterazione | sumerico: ETCSL, Oxford; Atrahasis: SEAL, Gerusalemme; Beroso: C. Müller, FHG II (DFHG); sanscrito: GRETIL; greco e latino: Perseus. Di Gilgamesh XI, della tavoletta dell'arca e di Ugarit c'è solo la traduzione | diritti degli autori |
-| Avesta e iscrizioni in persiano antico (in `index.html`, appendice N), brevi citazioni in traslitterazione | [avesta.org](https://www.avesta.org/), J. H. Peterson, dal testo di K. F. Geldner; R. G. Kent, Old Persian, 1953 | diritti degli autori |
-| Testi di Ebla (in `index.html`, appendice M), brevi citazioni in traslitterazione | A. Archi, 2005, 2015 e 2019; W. Sallaberger, 2018; il collegamento è in ogni scheda | diritti degli autori |
-| Testi egizi (in `index.html`, appendici J, K e O) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
-| Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
-| Autori latini cristiani (in `index.html`, appendice H) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
-| Nuovo Testamento (in `index.html`, appendice H) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
+| Livio, Plutarco e Dionigi (in `index.html`, sezione 22) | Perseus Digital Library | CC BY-SA 4.0 |
+| Tavole di Gubbio e tavola di Agnone (in `index.html`, sezione 22) | C. D. Buck, A Grammar of Oscan and Umbrian, 1904 | pubblico dominio |
+| Testi greci e latini (in `index.html`, sezioni 15, 17, 18 e 21, appendici G e H) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Dèi della Mesopotamia (in `index.html`, sezione 15), brevi citazioni in traslitterazione | sumerico: ETCSL, Oxford (CC BY-NC-SA 3.0); assiro: ORACC, State Archives of Assyria Online (CC BY-SA 3.0) e Ludlul (ORACC); Hammurabi: CDLI; Atrahasis: SEAL, Gerusalemme (CC BY-NC-ND). Dei testi letti nella Electronic Babylonian Library c'è solo la traduzione | come indicato |
+| Racconti del diluvio (in `index.html`, appendice I), brevi citazioni in traslitterazione | sumerico: ETCSL, Oxford; Atrahasis: SEAL, Gerusalemme; Beroso: C. Müller, FHG II (DFHG); sanscrito: GRETIL; greco e latino: Perseus. Di Gilgamesh XI, della tavoletta dell'arca e di Ugarit c'è solo la traduzione | diritti degli autori |
+| Avesta e iscrizioni in persiano antico (in `index.html`, sezione 18), brevi citazioni in traslitterazione | [avesta.org](https://www.avesta.org/), J. H. Peterson, dal testo di K. F. Geldner; R. G. Kent, Old Persian, 1953 | diritti degli autori |
+| Testi di Ebla (in `index.html`, sezione 16), brevi citazioni in traslitterazione | A. Archi, 2005, 2015 e 2019; W. Sallaberger, 2018; il collegamento è in ogni scheda | diritti degli autori |
+| Testi egizi (in `index.html`, sezione 17, appendici G e H) | [Ancient Egyptian Sentences](https://github.com/simondschweitzer/aes) | CC BY-SA 4.0 |
+| Clemente di Alessandria, Procopio e altri testi greci (in `index.html`, appendice E) | Perseus Digital Library e [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) | CC BY-SA 4.0 |
+| Autori latini cristiani (in `index.html`, appendice E) | [CSEL](https://github.com/OpenGreekAndLatin/csel-dev), Open Greek and Latin | CC BY-SA 4.0 |
+| Nuovo Testamento (in `index.html`, appendice E) | [SBLGNT](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
 | Sapienti alati di Nimrud (`bors-nimrud-*.jpg`, `bors-d-nimrud.jpg`) | A. H. Layard, The Monuments of Nineveh, 1849 | pubblico dominio |
 | Monumento 19 di La Venta (`bors-la-venta-*.jpg`, `bors-d-la-venta.jpg`) | Smithsonian, Bureau of American Ethnology, Bulletin 170, 1959 | senza copyright |
 | Affresco di Teotihuacan (`bors-teotihuacan.jpg`, `bors-d-teotihuacan.jpg`) | [Cleveland Museum of Art, 1963.252](https://clevelandart.org/art/1963.252) | CC0 |
