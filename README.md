@@ -2,7 +2,7 @@
 
 El, Elohim, Elyon e YHWH nei testi antichi: Bibbia ebraica, Qumran, apocrifi, iscrizioni, testi egiziani, tavolette cuneiformi, testi indiani, Omero e la storia fenicia di Sancuniatone.
 
-**Ideato e realizzato da Lodovico Rossetti con l’aiuto di Claude Opus 5.6 e Fable 5.2.**
+**Ideato e realizzato da Lodovico Rossetti con la collaborazione di Claude Opus 5.6 e Fable 5.2.**
 
 Le traduzioni letterali, le note e i confronti sono realizzati con l’intelligenza artificiale, non da uno studioso.
 
